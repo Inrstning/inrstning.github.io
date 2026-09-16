@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>宁英松 Yingsong Ning — NLP Researcher · LLM Memory · RL</title>
-<meta name="description" content="宁英松 Yingsong Ning — NLP researcher at Northeastern University & Baidu Wenxin. Building memory, retrieval, and reinforcement learning for large language models." />
+<title>宁英松 Yingsong Ning — Agent Algorithm Engineer · NLP Researcher</title>
+<meta name="description" content="宁英松 Yingsong Ning — Agent algorithm engineer & NLP researcher at Northeastern University. Building agents, memory, retrieval, and RL systems for LLMs at Tencent WeCom & Baidu Wenxin. First-author papers at ACL 2026 & EMNLP 2026." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,500;1,600;1,700&family=Noto+Serif+SC:wght@500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -436,6 +436,11 @@ section.tight { padding: 88px 0; }
 .tl-org { font-family: var(--sans); font-size: 12.5px; color: var(--ink-mute); }
 .tl-item p { font-family: var(--body); font-size: 13.5px; color: var(--ink-mute); line-height: 1.5; margin-top: 2px; }
 
+/* ---------- toolkit (skills) ---------- */
+.toolkit { margin-top: 56px; padding-top: 44px; border-top: 1px solid var(--line); display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }
+.toolkit .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.toolkit .chip { font-size: 11px; padding: 4px 10px; }
+
 /* ---------- dispatches (news) ---------- */
 .dispatches { background: var(--paper-warm); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .news-list { display: flex; flex-direction: column; }
@@ -532,6 +537,7 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
   .cta-grid { grid-template-columns: 1fr; gap: 40px; }
   .cta-art { max-width: 380px; margin: 0 auto; }
   .ledger-grid { grid-template-columns: 1fr; gap: 32px; }
+  .toolkit { grid-template-columns: 1fr; gap: 32px; }
   .laurels-grid { grid-template-columns: 1fr; }
   .foot-grid { grid-template-columns: 1fr 1fr; gap: 36px; }
   .nav-links { display: none; }
@@ -639,7 +645,7 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
 <div class="topbar">
   <div class="container topbar-inner">
     <span><b>宁英松</b> · Yingsong Ning</span>
-    <span class="mid">An NLP Researcher · Atelier</span>
+    <span class="mid">Agent Algorithm Engineer · Atelier</span>
     <span class="right">
       <span class="always"><span class="pulse"></span>Open to conversations</span>
       <a class="topbar-link" href="https://github.com/Inrstning" target="_blank" rel="noreferrer noopener">GitHub</a>
@@ -654,7 +660,7 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
     <a href="#top" class="brand" data-od-id="brand">
       <span class="brand-mark">宁</span>
       <span>Yingsong Ning</span>
-      <span class="brand-meta"><b>NLP Research</b>Memory · RL · TKG</span>
+      <span class="brand-meta"><b>Agent &amp; LLM Systems</b>Memory · RL · TKG</span>
     </a>
     <nav>
       <ul class="nav-links">
@@ -662,7 +668,7 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
         <li><a href="#studio">Studio<span class="num">04</span></a></li>
         <li><a href="#papers">Papers<span class="num">04</span></a></li>
         <li><a href="#ledger">Ledger<span class="num">02</span></a></li>
-        <li><a href="#dispatches">News<span class="num">06</span></a></li>
+        <li><a href="#dispatches">News<span class="num">08</span></a></li>
       </ul>
     </nav>
     <div class="nav-side">
@@ -690,13 +696,13 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
       <div class="nameplate" data-reveal>
         <span class="cn">宁 · 英 · 松</span>
       </div>
-      <span class="label" data-reveal>NLP Researcher · M.S. candidate <span class="ix">· Nº 01</span></span>
-      <h1 class="display" data-reveal>Building <em>memory</em>, <em>retrieval</em>, and <em>reinforcement</em> for language models<span class="dot">.</span></h1>
-      <p class="cn-sub" data-reveal>为大语言模型构建 <span class="em">记忆</span>、<span class="em">检索</span>与 <span class="em">强化学习</span>。</p>
-      <p class="lead" data-reveal>Researching long-term memory, hybrid retrieval, and RL post-training for large language models — currently an intern at <b>Baidu · Wenxin App</b>, and a Master&rsquo;s student at Northeastern University. First-author work accepted to <b>ACL 2026</b>.</p>
+      <span class="label" data-reveal>Agent Algorithm Engineer · M.S. candidate <span class="ix">· Nº 01</span></span>
+      <h1 class="display" data-reveal>Building <em>agents</em>, <em>memory</em>, and <em>reinforcement</em> for language models<span class="dot">.</span></h1>
+      <p class="cn-sub" data-reveal>为大语言模型构建 <span class="em">智能体</span>、<span class="em">记忆</span>与 <span class="em">强化学习</span>系统。</p>
+      <p class="lead" data-reveal>Building agent and LLM systems — currently an algorithm intern on <b>WeCom · 企业微信</b> at Tencent, previously <b>Baidu · Wenxin App</b>, and a Master&rsquo;s student at Northeastern University. First-author papers at <b>ACL 2026</b> and <b>EMNLP 2026</b>.</p>
       <div class="hero-actions" data-reveal>
         <a class="btn btn-primary" href="https://inrstning.github.io/files/Yingsong_Ning_CV.pdf" target="_blank" rel="noreferrer noopener">
-          CV (PDF · EN)
+          CV (PDF · 中文)
           <span class="arrow"><svg viewBox="0 0 24 24"><path d="M5 19L19 5M19 5H8M19 5v11"/></svg></span>
         </a>
         <a class="btn btn-ghost" href="https://github.com/Inrstning" target="_blank" rel="noreferrer noopener">
@@ -706,21 +712,21 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
       </div>
       <div class="hero-stats" data-reveal>
         <div class="stat">
-          <span class="ring solid">04</span>
-          <span class="stat-label"><b>papers</b>ACL · EMNLP</span>
+          <span class="ring solid">02</span>
+          <span class="stat-label"><b>first-author</b>ACL · EMNLP 2026</span>
         </div>
         <div class="stat">
-          <span class="ring coral">96%</span>
-          <span class="stat-label"><b>win-rate</b>+91% rel.</span>
+          <span class="ring coral">+91%</span>
+          <span class="stat-label"><b>blind-eval win</b>quality 96.00%</span>
         </div>
         <div class="stat">
-          <span class="ring">25</span>
-          <span class="stat-label"><b>age</b>M.S. candidate</span>
+          <span class="ring">0.96</span>
+          <span class="stat-label"><b>MRR</b>hybrid retrieval</span>
         </div>
       </div>
       <div class="hero-foot" data-reveal>
-        <span class="meta">↳ &nbsp; Memory · Retrieval · RL · TKG</span>
-        <span class="coord">39.90° N · 116.40° E · Beijing</span>
+        <span class="meta">↳ &nbsp; Agents · Memory · RL · TKG</span>
+        <span class="coord">23.13° N · 113.26° E · Guangzhou</span>
       </div>
     </div>
     <div class="hero-art" data-reveal="scale" data-od-id="hero-plate">
@@ -805,7 +811,7 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
         <g transform="translate(44 372) rotate(-5)">
           <path d="M0 0 L196 0 L196 16 A8 8 0 0 1 196 32 L196 48 L0 48 L0 32 A8 8 0 0 1 0 16 Z" fill="#efe7d2" stroke="#15140f" stroke-width="0.9"/>
           <line x1="0" y1="24" x2="196" y2="24" stroke="#15140f" stroke-width="0.4" stroke-dasharray="3 3"/>
-          <text x="10" y="20" font-family="Inter Tight, sans-serif" font-weight="700" font-size="10" fill="#15140f" letter-spacing="-0.01em">BEIJING ↔ SHENYANG</text>
+          <text x="10" y="20" font-family="Inter Tight, sans-serif" font-weight="700" font-size="10" fill="#15140f" letter-spacing="-0.01em">GUANGZHOU ↔ SHENYANG</text>
           <text x="10" y="40" font-family="JetBrains Mono, monospace" font-size="8" fill="#5a5448">M.S. · 2024—2027 · 保研</text>
           <text x="150" y="20" font-family="JetBrains Mono, monospace" font-size="8" fill="#15140f">SEAT 04</text>
           <text x="150" y="40" font-family="JetBrains Mono, monospace" font-size="8" fill="#ed6f5c">★ GATE B</text>
@@ -816,7 +822,7 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
         <text x="408" y="252" font-family="Inter Tight, sans-serif" font-weight="800" font-size="26" fill="#15140f" opacity="0.82" transform="rotate(8 408 252)">RL</text>
         <text x="92" y="316" font-family="JetBrains Mono, monospace" font-size="13" fill="#5a5448" transform="rotate(-4 92 316)">0.9643 · MRR</text>
         <text x="300" y="300" font-family="Playfair Display, serif" font-style="italic" font-weight="500" font-size="22" fill="#6e7448" opacity="0.8" transform="rotate(6 300 300)">retrieval</text>
-        <text x="330" y="452" font-family="JetBrains Mono, monospace" font-size="11" fill="#5a5448" transform="rotate(3 330 452)">t = 150 steps · GSPO</text>
+        <text x="330" y="452" font-family="JetBrains Mono, monospace" font-size="11" fill="#5a5448" transform="rotate(3 330 452)">GRPO · 130K samples</text>
 
         <!-- giant monogram (focal) -->
         <text x="262" y="300" text-anchor="middle" font-family="Playfair Display, serif" font-style="italic" font-weight="500" font-size="196" fill="#15140f" opacity="0.94">NY</text>
@@ -826,13 +832,13 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
 
         <!-- bottom coordinate rule -->
         <g font-family="JetBrains Mono, monospace" font-size="8" fill="#5a5448">
-          <text x="26" y="498">39.90° N · 116.40° E</text>
+          <text x="26" y="498">23.13° N · 113.26° E</text>
           <text x="494" y="498" text-anchor="end">PLATE Nº 08 · NYS</text>
         </g>
       </svg>
       <div class="index">
-        <span><span class="n">01</span>Memory</span>
-        <span class="on"><span class="n">02</span>Retrieval</span>
+        <span><span class="n">01</span>Agents</span>
+        <span class="on"><span class="n">02</span>Memory</span>
         <span><span class="n">03</span>RL</span>
         <span><span class="n">04</span>TKG</span>
       </div>
@@ -854,16 +860,16 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
       <div class="marquee-track" aria-hidden="true">
         <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">LLM</span><span class="wire-name">Long-term Memory</span></span>
         <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">RET</span><span class="wire-name">Hybrid Retrieval</span></span>
-        <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">RL</span><span class="wire-name">GRPO / GSPO</span></span>
+        <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">RL</span><span class="wire-name">GRPO · verl</span></span>
         <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">TKG</span><span class="wire-name">Temporal KG Forecasting</span></span>
         <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">RM</span><span class="wire-name">CTR Reward Models</span></span>
-        <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">SFT</span><span class="wire-name">Data Synthesis</span></span>
+        <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">AGT</span><span class="wire-name">Agent Workflow</span></span>
         <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">LLM</span><span class="wire-name">Long-term Memory</span></span>
         <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">RET</span><span class="wire-name">Hybrid Retrieval</span></span>
-        <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">RL</span><span class="wire-name">GRPO / GSPO</span></span>
+        <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">RL</span><span class="wire-name">GRPO · verl</span></span>
         <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">TKG</span><span class="wire-name">Temporal KG Forecasting</span></span>
         <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">RM</span><span class="wire-name">CTR Reward Models</span></span>
-        <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">SFT</span><span class="wire-name">Data Synthesis</span></span>
+        <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">AGT</span><span class="wire-name">Agent Workflow</span></span>
       </div>
     </div>
   </div>
@@ -880,8 +886,8 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
     <div class="section-header">
       <span class="label" data-reveal>Research directions <span class="ix">· Nº 02</span></span>
       <h2 class="display" data-reveal>Three threads I keep <em>pulling</em> on<span class="dot">.</span></h2>
-      <p class="cn-sub" data-reveal>我一直在追的三条线：<span class="em">记忆 · 强化 · 推理</span>。</p>
-      <p class="lead" data-reveal>My work lives at the intersection of memory, learning, and reasoning — the systems that let a language model remember, improve, and anticipate.</p>
+      <p class="cn-sub" data-reveal>我一直在追的三条线：<span class="em">智能体 · 强化 · 推理</span>。</p>
+      <p class="lead" data-reveal>My work lives at the intersection of agents, memory, learning, and reasoning — the systems that let a language model act, remember, improve, and anticipate.</p>
     </div>
     <div class="cards">
 
@@ -889,10 +895,10 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
         <div class="card-glyph">
           <svg viewBox="0 0 46 46"><rect x="8" y="14" width="30" height="22" rx="2"/><path d="M13 14V9h20v5M13 25h20M13 31h14"/><circle cx="33" cy="31" r="1.5" fill="currentColor" stroke="none"/></svg>
         </div>
-        <span class="card-num">01 · Memory</span>
-        <h3>LLM long-term memory &amp; <em>retrieval</em></h3>
-        <p>User-profile extraction, query rewriting, hybrid retrieval (BM25 + dense + reranker), and SFT data synthesis at production scale inside Wenxin App.</p>
-        <div class="chips"><span class="chip">BM25</span><span class="chip">Qwen3-Embed</span><span class="chip">Reranker</span><span class="chip">SFT</span></div>
+        <span class="card-num">01 · Agents &amp; Memory</span>
+        <h3>Agent systems &amp; long-term <em>memory</em></h3>
+        <p>BI coding agent at WeCom, production memory at Wenxin — prompt/skill orchestration, progressive context, tool calling, profile extraction, and hybrid retrieval at scale.</p>
+        <div class="chips"><span class="chip">Tool Calling</span><span class="chip">MCP</span><span class="chip">Context</span><span class="chip">BM25+Rerank</span></div>
       </div>
 
       <div class="card" data-reveal data-od-id="card-rl">
@@ -901,8 +907,8 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
         </div>
         <span class="card-num">02 · Reinforcement</span>
         <h3>RL post-training <em>for</em> LLMs</h3>
-        <p>GRPO / GSPO policy optimization, learned CTR reward models, reward-hacking mitigation, and the verl + FSDP + vLLM rollout pipelines that make them train.</p>
-        <div class="chips"><span class="chip">GRPO</span><span class="chip">GSPO</span><span class="chip">CTR-RM</span><span class="chip">verl</span></div>
+        <p>GRPO preference optimization on verl, click-preference reward models, distilled small-model serving, and the distributed training + rollout pipelines that make them ship.</p>
+        <div class="chips"><span class="chip">GRPO</span><span class="chip">CTR-RM</span><span class="chip">verl</span><span class="chip">vLLM</span></div>
       </div>
 
       <div class="card" data-reveal data-od-id="card-reasoning">
@@ -931,44 +937,44 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
       <span class="label" data-reveal>Selected projects <span class="ix">· Nº 03</span></span>
       <h2 class="display" data-reveal>Systems I've <em>built</em>, measured, and <em>shipped</em><span class="dot">.</span></h2>
       <p class="cn-sub" data-reveal>亲手<span class="em">构建</span>、度量并<span class="em">上线</span>的系统。</p>
-      <p class="lead" data-reveal style="color:rgba(247,241,222,0.6);max-width:46ch;">Four projects spanning industry RL training, production retrieval pipelines, distilled memory recall, and coursework research — each with a number that moved.</p>
+      <p class="lead" data-reveal style="color:rgba(247,241,222,0.6);max-width:46ch;">Four shipped projects spanning agent orchestration at WeCom, production memory &amp; retrieval, personalized generation, and RL post-training — each with a number that moved.</p>
     </div>
     <div class="studio-grid">
 
-      <div class="work-card" data-reveal data-od-id="work-grpo">
-        <div class="work-head"><span class="work-num">P · 01</span><span class="work-org">Baidu Wenxin</span></div>
-        <h3>GRPO-based SUG model <em>optimization</em></h3>
-        <span class="work-meta">2026.02 — Present · verl + FSDP + vLLM rollout</span>
-        <p>Built a CTR-driven reward model (Qwen3-Embedding + MLP) and trained suggestion-generation policies with GSPO. Converges in 150 steps versus GRPO&rsquo;s 300, with high-quality suggestion rate climbing from 78.91% to 96.00%.</p>
-        <div class="work-metric"><span class="big">+91%</span><span class="lbl">relative win-rate · blind eval 65.66% vs 34.34%</span></div>
-        <div class="work-chips"><span class="chip">GRPO</span><span class="chip">GSPO</span><span class="chip">CTR-RM</span><span class="chip">verl</span><span class="chip">vLLM</span></div>
+      <div class="work-card" data-reveal data-od-id="work-agent">
+        <div class="work-head"><span class="work-num">P · 01</span><span class="work-org">Tencent WeCom</span></div>
+        <h3>Smart-Sheets BI coding <em>agent</em></h3>
+        <span class="work-meta">2026.06 — Present · Agent module, algo lead</span>
+        <p>Stage-routed prompts with phase gates and structured context injection (−19.5% prompt chars), window-aware context compression, tool calling, and proactive analysis queries generated from schema + data profile.</p>
+        <div class="work-metric"><span class="big">400K</span><span class="lbl">TPM operating point · 47.8 QPM · P99 10.4s</span></div>
+        <div class="work-chips"><span class="chip">Agent Workflow</span><span class="chip">Context</span><span class="chip">Tool Calling</span><span class="chip">Evals</span></div>
       </div>
 
       <div class="work-card" data-reveal data-od-id="work-retrieval">
         <div class="work-head"><span class="work-num">P · 02</span><span class="work-org">Baidu Wenxin</span></div>
         <h3>User memory extraction &amp; <em>hybrid</em> retrieval</h3>
-        <span class="work-meta">2025.12 — 2026.02</span>
-        <p>Two-level profile extraction pipeline and query rewriting (81.7% effective rewrite rate), backed by BM25 + Qwen3-Embedding + Qwen3-Reranker hybrid retrieval serving the memory module in production.</p>
+        <span class="work-meta">2025.12 — 2026.02 · shipped online</span>
+        <p>Two-level profile extraction, profile-aware query rewriting (81.7% effective rate), and BM25 + Qwen3-Embedding + Qwen3-Reranker retrieval; the rewriter distilled to Qwen3-4B and shipped to production.</p>
         <div class="work-metric"><span class="big">0.9643</span><span class="lbl">MRR · Recall@5 at 67.25%</span></div>
-        <div class="work-chips"><span class="chip">BM25</span><span class="chip">Qwen3-Embed</span><span class="chip">Qwen3-Reranker</span></div>
+        <div class="work-chips"><span class="chip">BM25</span><span class="chip">Qwen3-Embed</span><span class="chip">Qwen3-Reranker</span><span class="chip">Distill</span></div>
       </div>
 
-      <div class="work-card" data-reveal data-od-id="work-distill">
+      <div class="work-card" data-reveal data-od-id="work-guidance">
         <div class="work-head"><span class="work-num">P · 03</span><span class="work-org">Baidu Wenxin</span></div>
-        <h3>Personalized memory recall &amp; <em>rewriting</em></h3>
-        <span class="work-meta">2025.12 — 2026.01</span>
-        <p>Distilled Doubao-seed (teacher) down to Qwen3.5-2B (student) using a 5-step chain-of-thought over 175k labelled examples — a tenth of the cost at near-teacher consistency.</p>
-        <div class="work-metric"><span class="big">72.7%</span><span class="lbl">consistency · 1/10 the inference cost</span></div>
-        <div class="work-chips"><span class="chip">Distillation</span><span class="chip">CoT</span><span class="chip">175k labels</span></div>
+        <h3>Personalized proactive <em>guidance</em> generation</h3>
+        <span class="work-meta">2026.05 — 2026.06 · Qwen3-8B + vLLM</span>
+        <p>User-state summaries fusing long-term profile, short-term interest, recent behavior and last Q&amp;A, decoded into 0–3 self-contained next-step suggestions with closed-set validation filtering.</p>
+        <div class="work-metric"><span class="big">0–3</span><span class="lbl">suggestions · 20K distilled samples · full SFT</span></div>
+        <div class="work-chips"><span class="chip">Qwen3-8B</span><span class="chip">SFT</span><span class="chip">vLLM</span><span class="chip">Guardrails</span></div>
       </div>
 
-      <div class="work-card" data-reveal data-od-id="work-qg">
-        <div class="work-head"><span class="work-num">P · 04</span><span class="work-org">Coursework</span></div>
-        <h3>Knowledge-retrieval question <em>generation</em></h3>
-        <span class="work-meta">2023.12 — 2024.06 · RAG + LoRA</span>
-        <p>BGE-M3 multi-route retrieval feeding a LoRA-finetuned Qwen2.5-14B generator, with chain/pattern-of-thought dual-verification on the questions it produced for C-programming practice.</p>
-        <div class="work-metric"><span class="big">2×</span><span class="lbl">verification · CoT + PoT dual-path</span></div>
-        <div class="work-chips"><span class="chip">BGE-M3</span><span class="chip">LoRA</span><span class="chip">Qwen2.5-14B</span><span class="chip">CoT/PoT</span></div>
+      <div class="work-card" data-reveal data-od-id="work-grpo">
+        <div class="work-head"><span class="work-num">P · 04</span><span class="work-org">Baidu Wenxin</span></div>
+        <h3>GRPO-based SUG model <em>optimization</em></h3>
+        <span class="work-meta">2026.02 — 2026.06 · verl + Qwen3-1.7B</span>
+        <p>Click-preference reward model (ranking accuracy → 54%) with multi-level negative sampling, then GRPO over 130K online samples fusing format, QC and preference rewards.</p>
+        <div class="work-metric"><span class="big">+91%</span><span class="lbl">relative win-rate · quality 78.91% → 96.00% · blind 65.66%</span></div>
+        <div class="work-chips"><span class="chip">GRPO</span><span class="chip">CTR-RM</span><span class="chip">verl</span><span class="chip">vLLM</span></div>
       </div>
 
     </div>
@@ -980,11 +986,11 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
   <div class="container">
     <div class="sec-rule">
       <span class="roman">IV.</span>
-      <span class="meta-grp"><span>Publications / Selected Papers</span><span class="dot-mark">•</span><span><b>Reviewed &amp; in flight</b></span></span>
+      <span class="meta-grp"><span>Publications / Selected Papers</span><span class="dot-mark">•</span><span><b>Two first-author papers</b></span></span>
       <span>004 / 008</span>
     </div>
     <div class="section-header">
-      <span class="label" data-reveal>Selected papers &amp; preprints <span class="ix">· Nº 04</span></span>
+      <span class="label" data-reveal>Selected publications <span class="ix">· Nº 04</span></span>
       <h2 class="display" data-reveal>Where the <em>ideas</em> became <em>arguments</em><span class="dot">.</span></h2>
       <p class="cn-sub" data-reveal>把<span class="em">想法</span>写成<span class="em">论证</span>的地方。</p>
     </div>
@@ -1004,7 +1010,7 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
           </div>
         </div>
         <div class="pub-side">
-          <span class="pub-venue">ACL 2026</span>
+          <span class="pub-venue">ACL 2026 · CCF-A</span>
           <span class="pub-status accepted">Accepted</span>
           <span class="pub-role">First author</span>
         </div>
@@ -1033,13 +1039,13 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
       <div class="pub-row" data-reveal data-od-id="pub-iii">
         <span class="pub-roman">iii.</span>
         <div class="pub-body">
-          <h3>Reasoning Along Temporal Paths: A Hybrid Transformer Architecture for Temporal Knowledge Graph Forecasting.</h3>
+          <h3>HTA: Temporal Reasoning Transformer with Temporal Context Encoding for Temporal Knowledge Graph Forecasting.</h3>
           <div class="pub-authors">Yingsong Ning, et al.</div>
-          <p class="pub-abstract">A hybrid Transformer with multi-hop reasoning paths and an attention-mixer — +20% MRR on GDELT versus prior state of the art.</p>
+          <p class="pub-abstract">A hybrid Transformer that organizes query history into ARTS sequences along temporal reasoning paths, with relation-aware temporal context encoding — SOTA on four benchmarks, +18.14 pp MRR on GDELT.</p>
         </div>
         <div class="pub-side">
-          <span class="pub-venue">ACL · sub.</span>
-          <span class="pub-status review">Under review</span>
+          <span class="pub-venue">EMNLP 2026</span>
+          <span class="pub-status accepted">Accepted</span>
           <span class="pub-role">First author</span>
         </div>
       </div>
@@ -1089,7 +1095,7 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
           <span class="tl-when">2024.09 — 2027.06 (expected)</span>
           <h5>M.S. in Computer Science</h5>
           <span class="tl-org">Northeastern University (China) · recommended admission 保研</span>
-          <p>Researching LLM memory systems, retrieval, RL post-training, and temporal knowledge-graph reasoning.</p>
+          <p>Researching agent systems, LLM memory, retrieval, RL post-training, and temporal knowledge-graph reasoning.</p>
         </div>
         <div class="tl-item">
           <span class="tl-when">2020.09 — 2024.07</span>
@@ -1102,19 +1108,36 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
       <div class="ledger-col" data-reveal>
         <h4>Experience <span class="dot">•</span> 经历</h4>
         <div class="tl-item">
-          <span class="tl-when">2025.12 — Present</span>
-          <h5>NLP Algorithm Intern</h5>
-          <span class="tl-org">Baidu · Wenxin App (文心 App) · Beijing</span>
-          <p>Owning the long/short-term memory module: profile extraction, query rewriting, hybrid retrieval, suggestion generation, and GRPO/GSPO RL training.</p>
+          <span class="tl-when">2026.06 — Present</span>
+          <h5>Algorithm Intern · Agent &amp; LLM Systems</h5>
+          <span class="tl-org">Tencent · WeCom 企业微信 (WXG) · Guangzhou</span>
+          <p>Building the Smart-Sheets BI coding agent: prompt/skill orchestration, context compression, tool calling, proactive query suggestion, automated evals, and serving governance.</p>
         </div>
         <div class="tl-item">
-          <span class="tl-when">Ongoing</span>
-          <h5>Open-source &amp; Contests</h5>
+          <span class="tl-when">2025.12 — 2026.06</span>
+          <h5>NLP Algorithm Intern</h5>
+          <span class="tl-org">Baidu · Wenxin App (文心 App) · Beijing</span>
+          <p>Owned Agent memory and generative recommendation: profile extraction, hybrid retrieval, small-model distillation, and GRPO preference optimization.</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-when">2020 — Present</span>
+          <h5>Contests &amp; Honours</h5>
           <span class="tl-org">CCCC · CCGC · MCM/ICM</span>
-          <p>Multiple national-level prizes; a consistent contributor on competitive programming and modeling teams.</p>
+          <p>National-level awards three years running across computing design, computer-game contests, and mathematical modeling.</p>
         </div>
       </div>
 
+    </div>
+
+    <div class="toolkit" data-reveal>
+      <div class="ledger-col">
+        <h4>Agent &amp; LLM Systems <span class="dot">•</span> 专业技能</h4>
+        <div class="chips"><span class="chip">Agent Workflow</span><span class="chip">Progressive Context</span><span class="chip">Tool Calling</span><span class="chip">MCP</span><span class="chip">Context Compression</span><span class="chip">Session State</span><span class="chip">Sandbox</span><span class="chip">Langfuse / OpenTelemetry</span><span class="chip">Automated Evals</span></div>
+      </div>
+      <div class="ledger-col">
+        <h4>Algorithms &amp; Engineering <span class="dot">•</span> 工程栈</h4>
+        <div class="chips"><span class="chip">SFT</span><span class="chip">GRPO</span><span class="chip">Reward Model</span><span class="chip">Embedding / BM25 / Reranker / RAG</span><span class="chip">Qwen</span><span class="chip">vLLM</span><span class="chip">verl</span><span class="chip">Swift</span><span class="chip">Python</span><span class="chip">TypeScript / NestJS</span><span class="chip">Load Testing</span></div>
+      </div>
     </div>
   </div>
 </section>
@@ -1133,9 +1156,11 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
       <p class="cn-sub" data-reveal>来自<span class="em">案头</span>的近况。</p>
     </div>
     <div class="news-list">
+      <div class="news-row" data-reveal><span class="news-when">2026 · 06</span><span class="news-kind work">Work</span><span class="news-body">Joined <b>Tencent · WeCom (企业微信)</b> as an algorithm intern — building the Smart-Sheets BI coding agent.</span></div>
+      <div class="news-row" data-reveal><span class="news-when">2026 · 06</span><span class="news-kind">Paper</span><span class="news-body"><em>HTA</em> accepted to <b>EMNLP 2026</b> (first author) — a hybrid temporal Transformer; +18.14 pp MRR on GDELT.</span></div>
       <div class="news-row" data-reveal><span class="news-when">2026 · 05</span><span class="news-kind milestone">Note</span><span class="news-body">Personal homepage relaunched in the Atelier — <em>this very page.</em></span></div>
       <div class="news-row" data-reveal><span class="news-when">2026 · 04</span><span class="news-kind">Paper</span><span class="news-body"><a href="https://aclanthology.org/2026.findings-acl.1471/" target="_blank" rel="noreferrer noopener"><em>Critic Rule Induction</em></a> accepted to <b>ACL 2026</b> (first author) — an adversarial rule-induction framework with generator–critic LMs.</span></div>
-      <div class="news-row" data-reveal><span class="news-when">2026 · 02</span><span class="news-kind work">Work</span><span class="news-body">Started a new project: <b>GRPO-based SUG model optimization</b> at Baidu.</span></div>
+      <div class="news-row" data-reveal><span class="news-when">2026 · 02</span><span class="news-kind work">Work</span><span class="news-body">Started <b>GRPO-based SUG model optimization</b> at Baidu — later lifting win-rate by 91% relative.</span></div>
       <div class="news-row" data-reveal><span class="news-when">2025 · 12</span><span class="news-kind work">Work</span><span class="news-body">Joined <b>Baidu / Wenxin App</b> as an NLP algorithm intern.</span></div>
       <div class="news-row" data-reveal><span class="news-when">2025 · 09</span><span class="news-kind">Paper</span><span class="news-body"><a href="https://aclanthology.org/2025.findings-emnlp.1017/" target="_blank" rel="noreferrer noopener"><em>DLTKG</em></a> accepted to <b>EMNLP 2025</b> (co-author) — diffusion-based denoising over historical evolution paths.</span></div>
       <div class="news-row" data-reveal><span class="news-when">2024 · 09</span><span class="news-kind milestone">Milestone</span><span class="news-body">Began M.S. at Northeastern University via recommended admission (保研).</span></div>
@@ -1160,8 +1185,8 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
       <div class="laurel" data-reveal data-od-id="laurel-1">
         <span class="star">✦</span>
         <div class="laurel-body">
-          <h5>National First Prize · China Collegiate Computing Contest</h5>
-          <p>中国大学生计算机大赛 · 全国一等奖 — three consecutive years.</p>
+          <h5>National Award · China Collegiate Computing Contest</h5>
+          <p>中国大学生计算机设计大赛 · 国家级奖项 — three consecutive years, 2020–present.</p>
         </div>
       </div>
       <div class="laurel" data-reveal data-od-id="laurel-2">
@@ -1181,8 +1206,8 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
       <div class="laurel" data-reveal data-od-id="laurel-4">
         <span class="star">✦</span>
         <div class="laurel-body">
-          <h5>Outstanding Student of Shenyang City</h5>
-          <p>沈阳市优秀学生 · University First-class Scholarship.</p>
+          <h5>Outstanding Graduate of Liaoning Province</h5>
+          <p>辽宁省优秀毕业生 · 沈阳市优秀大学生.</p>
         </div>
       </div>
     </div>
@@ -1200,9 +1225,9 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
     <div class="cta-grid">
       <div data-reveal>
         <span class="label">Start a conversation <span class="ix">· Nº 08</span></span>
-        <h2 class="display">Always open to <em>conversations</em> on memory, retrieval &amp; <em>RL</em><span class="dot">.</span></h2>
-        <p class="cn-sub">关于<span class="em">记忆、检索与强化学习</span>，随时欢迎交流。</p>
-        <p class="lead">Whether it&rsquo;s a research collaboration, an internship conversation, or a question about a paper — the door is open. Mail is the fastest way to reach me.</p>
+        <h2 class="display">Always open to <em>conversations</em> on agents, memory &amp; <em>RL</em><span class="dot">.</span></h2>
+        <p class="cn-sub">关于<span class="em">智能体、记忆与强化学习</span>，随时欢迎交流。</p>
+        <p class="lead">Whether it&rsquo;s an Agent-algorithm role, a research collaboration, or a question about a paper — the door is open. Mail is the fastest way to reach me.</p>
         <div class="cta-actions">
           <a class="btn btn-primary" href="https://inrstning.github.io/files/Yingsong_Ning_CV.pdf" target="_blank" rel="noreferrer noopener">
             Download CV (PDF)
@@ -1215,8 +1240,8 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
         </div>
         <div class="cta-foot">
           <span class="stamp">● Available</span>
-          <span>Beijing &amp; Shenyang</span>
-          <span style="margin-left:auto;">39.90° N · 116.40° E</span>
+          <span>Guangzhou &amp; Shenyang</span>
+          <span style="margin-left:auto;">23.13° N · 113.26° E</span>
         </div>
       </div>
       <div class="cta-art" data-reveal="right" data-od-id="cta-plate">
@@ -1239,7 +1264,7 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
           <text x="210" y="300" text-anchor="middle" font-family="Noto Serif SC, serif" font-size="26" fill="#ed6f5c" letter-spacing="6">来信</text>
           <g font-family="JetBrains Mono, monospace" font-size="9" fill="#5a5448">
             <text x="22" y="470">↳ drop a line</text>
-            <text x="22" y="488">memory · retrieval · RL</text>
+            <text x="22" y="488">agents · memory · RL</text>
           </g>
         </svg>
         <div class="ribbon">NY &nbsp;·&nbsp; FIN.</div>
@@ -1254,8 +1279,8 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="#top" class="brand"><span class="brand-mark">宁</span><span>Yingsong Ning</span></a>
-        <p>NLP researcher building <b>memory, retrieval, and reinforcement learning</b> for large language models. M.S. candidate at Northeastern University; intern at Baidu Wenxin. First-author work at ACL 2026.</p>
-        <a class="foot-cta" href="https://inrstning.github.io/files/Yingsong_Ning_CV.pdf" target="_blank" rel="noreferrer noopener">Download CV <span class="meta">PDF · EN · 2026</span></a>
+        <p>Agent algorithm engineer and NLP researcher building <b>agents, memory, retrieval, and reinforcement learning</b> systems for large language models. M.S. candidate at Northeastern University; algorithm intern at Tencent WeCom, previously Baidu Wenxin. First-author work at ACL 2026 &amp; EMNLP 2026.</p>
+        <a class="foot-cta" href="https://inrstning.github.io/files/Yingsong_Ning_CV.pdf" target="_blank" rel="noreferrer noopener">Download CV <span class="meta">PDF · 中文 · 2026.09</span></a>
       </div>
       <div class="foot-col">
         <h5>Site</h5>
@@ -1271,7 +1296,7 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
         <ul>
           <li><a href="https://github.com/Inrstning" target="_blank" rel="noreferrer noopener">GitHub · @Inrstning</a></li>
           <li><a href="mailto:inrstning@gmail.com">inrstning@gmail.com</a></li>
-          <li><a href="https://inrstning.github.io/files/Yingsong_Ning_CV.pdf" target="_blank" rel="noreferrer noopener">CV (PDF · EN)</a></li>
+          <li><a href="https://inrstning.github.io/files/Yingsong_Ning_CV.pdf" target="_blank" rel="noreferrer noopener">CV (PDF · 中文)</a></li>
           <li><a href="https://scholar.google.com" target="_blank" rel="noreferrer noopener">Scholar · soon</a></li>
         </ul>
       </div>
@@ -1280,7 +1305,7 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
         <ul>
           <li><span style="color:var(--ink-mute);">Type · Inter Tight / Playfair</span></li>
           <li><span style="color:var(--ink-mute);">Build · Atelier Zero</span></li>
-          <li><span style="color:var(--ink-mute);">Updated · MMXXVI · 五月</span></li>
+          <li><span style="color:var(--ink-mute);">Updated · MMXXVI · 九月</span></li>
           <li><a href="https://inrstning.github.io/zh/">中文版主页 →</a></li>
         </ul>
       </div>
@@ -1288,8 +1313,8 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
     <div class="foot-bottom">
       <span><span class="pulse"></span>● <b style="color:var(--ink);">宁英松 Yingsong Ning</b> · © 2026 · Vol. 01 / Issue Nº 26</span>
       <span class="right">
-        <span>Beijing · Shenyang</span>
-        <span>39.90° N · 116.40° E</span>
+        <span>Guangzhou · Shenyang</span>
+        <span>23.13° N · 113.26° E</span>
         <span style="color:var(--coral);">♥ MMXXVI</span>
       </span>
     </div>

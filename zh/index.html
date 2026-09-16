@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>宁英松 · NLP 研究者 — 记忆 · 检索 · 强化学习</title>
-<meta name="description" content="宁英松 — 东北大学硕士、百度文心实习生。为大语言模型构建长期记忆、混合检索与强化学习。ACL 2026 一作。" />
+<title>宁英松 · Agent 算法工程师 — 智能体 · 记忆 · 强化学习</title>
+<meta name="description" content="宁英松 — 东北大学硕士，Agent 算法工程师 / NLP 研究者。现于腾讯企业微信实习，曾于百度文心。为大语言模型构建智能体、记忆、检索与强化学习系统。ACL 2026 与 EMNLP 2026 一作。" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,500;1,600;1,700&family=Noto+Serif+SC:wght@500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -425,6 +425,11 @@ section.tight { padding: 88px 0; }
 .tl-org { font-family: var(--sans); font-size: 12.5px; color: var(--ink-mute); }
 .tl-item p { font-family: var(--body); font-size: 13.5px; color: var(--ink-mute); line-height: 1.5; margin-top: 2px; }
 
+/* ---------- toolkit (skills) ---------- */
+.toolkit { margin-top: 56px; padding-top: 44px; border-top: 1px solid var(--line); display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }
+.toolkit .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.toolkit .chip { font-size: 11px; padding: 4px 10px; }
+
 /* ---------- dispatches (news) ---------- */
 .dispatches { background: var(--paper-warm); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .news-list { display: flex; flex-direction: column; }
@@ -521,6 +526,7 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
   .cta-grid { grid-template-columns: 1fr; gap: 40px; }
   .cta-art { max-width: 380px; margin: 0 auto; }
   .ledger-grid { grid-template-columns: 1fr; gap: 32px; }
+  .toolkit { grid-template-columns: 1fr; gap: 32px; }
   .laurels-grid { grid-template-columns: 1fr; }
   .foot-grid { grid-template-columns: 1fr 1fr; gap: 36px; }
   .nav-links { display: none; }
@@ -638,7 +644,7 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
 <div class="topbar">
   <div class="container topbar-inner">
     <span><b>宁英松</b> · Yingsong Ning</span>
-    <span class="mid">NLP 研究者 · 工作室</span>
+    <span class="mid">Agent 算法工程师 · 工作室</span>
     <span class="right">
       <span class="always"><span class="pulse"></span>招聘合作欢迎</span>
       <a class="topbar-link" href="https://github.com/Inrstning" target="_blank" rel="noreferrer noopener">GitHub</a>
@@ -653,7 +659,7 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
     <a href="#top" class="brand" data-od-id="brand">
       <span class="brand-mark">宁</span>
       <span>Yingsong Ning</span>
-      <span class="brand-meta"><b>NLP 研究</b>记忆 · RL · TKG</span>
+      <span class="brand-meta"><b>Agent 与 LLM 系统</b>记忆 · RL · TKG</span>
     </a>
     <nav>
       <ul class="nav-links">
@@ -661,7 +667,7 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
         <li><a href="#studio">项目<span class="num">04</span></a></li>
         <li><a href="#papers">论文<span class="num">04</span></a></li>
         <li><a href="#ledger">履历<span class="num">02</span></a></li>
-        <li><a href="#dispatches">动态<span class="num">06</span></a></li>
+        <li><a href="#dispatches">动态<span class="num">08</span></a></li>
       </ul>
     </nav>
     <div class="nav-side">
@@ -689,9 +695,9 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
       <div class="nameplate" data-reveal>
         <span class="cn">YINGSONG · NING</span>
       </div>
-      <span class="label" data-reveal>NLP 研究者 · 硕士在读 <span class="ix">· Nº 01</span></span>
-      <h1 class="display" data-reveal>为大语言模型构建 <em>记忆</em>、<em>检索</em>与 <em>强化学习</em><span class="dot">。</span></h1>
-      <p class="lead" data-reveal>研究大语言模型的长期记忆、混合检索与强化学习后训练——现于 <b>百度 · 文心 App</b> 实习，东北大学硕士在读。一作论文被 <b>ACL 2026</b> 录用。</p>
+      <span class="label" data-reveal>Agent 算法工程师 · 硕士在读 <span class="ix">· Nº 01</span></span>
+      <h1 class="display" data-reveal>为大语言模型构建 <em>智能体</em>、<em>记忆</em>与 <em>强化学习</em>系统<span class="dot">。</span></h1>
+      <p class="lead" data-reveal>构建 Agent 与 LLM 系统——现于 <b>腾讯 · 企业微信</b> 实习，曾于 <b>百度 · 文心 App</b>，东北大学硕士在读。一作论文被 <b>ACL 2026</b> 与 <b>EMNLP 2026</b> 录用。</p>
       <div class="hero-actions" data-reveal>
         <a class="btn btn-primary" href="https://inrstning.github.io/files/Yingsong_Ning_CV.pdf" target="_blank" rel="noreferrer noopener">
           下载简历（PDF）
@@ -704,21 +710,21 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
       </div>
       <div class="hero-stats" data-reveal>
         <div class="stat">
-          <span class="ring solid">04</span>
-          <span class="stat-label"><b>论文</b>ACL · EMNLP</span>
+          <span class="ring solid">02</span>
+          <span class="stat-label"><b>一作论文</b>ACL · EMNLP 2026</span>
         </div>
         <div class="stat">
-          <span class="ring coral">96%</span>
-          <span class="stat-label"><b>胜率</b>相对提升 +91%</span>
+          <span class="ring coral">+91%</span>
+          <span class="stat-label"><b>盲评胜率</b>优质率 96.00%</span>
         </div>
         <div class="stat">
-          <span class="ring">25</span>
-          <span class="stat-label"><b>年龄</b>硕士在读</span>
+          <span class="ring">0.96</span>
+          <span class="stat-label"><b>MRR</b>混合检索</span>
         </div>
       </div>
       <div class="hero-foot" data-reveal>
-        <span class="meta">↳ &nbsp; 记忆 · 检索 · 强化学习 · 时序知识图谱</span>
-        <span class="coord">39.90° N · 116.40° E · 北京</span>
+        <span class="meta">↳ &nbsp; 智能体 · 记忆 · 强化学习 · 时序知识图谱</span>
+        <span class="coord">23.13° N · 113.26° E · 广州</span>
       </div>
     </div>
     <div class="hero-art" data-reveal="scale" data-od-id="hero-plate">
@@ -803,7 +809,7 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
         <g transform="translate(44 372) rotate(-5)">
           <path d="M0 0 L196 0 L196 16 A8 8 0 0 1 196 32 L196 48 L0 48 L0 32 A8 8 0 0 1 0 16 Z" fill="#efe7d2" stroke="#15140f" stroke-width="0.9"/>
           <line x1="0" y1="24" x2="196" y2="24" stroke="#15140f" stroke-width="0.4" stroke-dasharray="3 3"/>
-          <text x="10" y="20" font-family="Inter Tight, sans-serif" font-weight="700" font-size="10" fill="#15140f" letter-spacing="-0.01em">BEIJING ↔ SHENYANG</text>
+          <text x="10" y="20" font-family="Inter Tight, sans-serif" font-weight="700" font-size="10" fill="#15140f" letter-spacing="-0.01em">GUANGZHOU ↔ SHENYANG</text>
           <text x="10" y="40" font-family="JetBrains Mono, monospace" font-size="8" fill="#5a5448">M.S. · 2024—2027 · 保研</text>
           <text x="150" y="20" font-family="JetBrains Mono, monospace" font-size="8" fill="#15140f">SEAT 04</text>
           <text x="150" y="40" font-family="JetBrains Mono, monospace" font-size="8" fill="#ed6f5c">★ GATE B</text>
@@ -814,7 +820,7 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
         <text x="420" y="252" font-family="Inter Tight, sans-serif" font-weight="800" font-size="26" fill="#15140f" opacity="0.82" transform="rotate(8 420 252)">RL</text>
         <text x="92" y="316" font-family="JetBrains Mono, monospace" font-size="13" fill="#5a5448" transform="rotate(-4 92 316)">0.9643 · MRR</text>
         <text x="300" y="300" font-family="Noto Serif SC, serif" font-size="24" fill="#6e7448" opacity="0.8" transform="rotate(6 300 300)">检索</text>
-        <text x="300" y="452" font-family="JetBrains Mono, monospace" font-size="11" fill="#5a5448" transform="rotate(3 300 452)">t = 150 steps · GSPO</text>
+        <text x="300" y="452" font-family="JetBrains Mono, monospace" font-size="11" fill="#5a5448" transform="rotate(3 300 452)">GRPO · 13 万样本</text>
 
         <!-- giant monogram (focal) -->
         <text x="262" y="300" text-anchor="middle" font-family="Playfair Display, serif" font-style="italic" font-weight="500" font-size="196" fill="#15140f" opacity="0.94">NY</text>
@@ -824,13 +830,13 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
 
         <!-- bottom coordinate rule -->
         <g font-family="JetBrains Mono, monospace" font-size="8" fill="#5a5448">
-          <text x="26" y="498">39.90° N · 116.40° E</text>
+          <text x="26" y="498">23.13° N · 113.26° E</text>
           <text x="494" y="498" text-anchor="end">PLATE Nº 08 · YNS</text>
         </g>
       </svg>
       <div class="index">
-        <span><span class="n">01</span>记忆</span>
-        <span class="on"><span class="n">02</span>检索</span>
+        <span><span class="n">01</span>智能体</span>
+        <span class="on"><span class="n">02</span>记忆</span>
         <span><span class="n">03</span>强化</span>
         <span><span class="n">04</span>时序图谱</span>
       </div>
@@ -852,16 +858,16 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
       <div class="marquee-track" aria-hidden="true">
         <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">LLM</span><span class="wire-name">长期记忆</span></span>
         <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">RET</span><span class="wire-name">混合检索</span></span>
-        <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">RL</span><span class="wire-name">GRPO / GSPO</span></span>
+        <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">RL</span><span class="wire-name">GRPO · verl</span></span>
         <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">TKG</span><span class="wire-name">时序知识图谱预测</span></span>
         <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">RM</span><span class="wire-name">CTR 奖励模型</span></span>
-        <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">SFT</span><span class="wire-name">数据合成</span></span>
+        <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">AGT</span><span class="wire-name">Agent 工作流</span></span>
         <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">LLM</span><span class="wire-name">长期记忆</span></span>
         <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">RET</span><span class="wire-name">混合检索</span></span>
-        <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">RL</span><span class="wire-name">GRPO / GSPO</span></span>
+        <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">RL</span><span class="wire-name">GRPO · verl</span></span>
         <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">TKG</span><span class="wire-name">时序知识图谱预测</span></span>
         <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">RM</span><span class="wire-name">CTR 奖励模型</span></span>
-        <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">SFT</span><span class="wire-name">数据合成</span></span>
+        <span class="wire-item"><span class="wire-dot">·</span><span class="wire-coord">AGT</span><span class="wire-name">Agent 工作流</span></span>
       </div>
     </div>
   </div>
@@ -878,7 +884,7 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
     <div class="section-header">
       <span class="label" data-reveal>研究方向 <span class="ix">· Nº 02</span></span>
       <h2 class="display" data-reveal>我一直在追的<em>三条线</em><span class="dot">。</span></h2>
-      <p class="lead" data-reveal>我的研究在记忆、学习与推理的交汇处——那些让语言模型记住、改进与预见的系统。</p>
+      <p class="lead" data-reveal>我的研究在智能体、记忆、学习与推理的交汇处——那些让语言模型会行动、能记住、可改进、有预见的系统。</p>
     </div>
     <div class="cards">
 
@@ -886,10 +892,10 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
         <div class="card-glyph">
           <svg viewBox="0 0 46 46"><rect x="8" y="14" width="30" height="22" rx="2"/><path d="M13 14V9h20v5M13 25h20M13 31h14"/><circle cx="33" cy="31" r="1.5" fill="currentColor" stroke="none"/></svg>
         </div>
-        <span class="card-num">01 · 记忆</span>
-        <h3>LLM 长期记忆与 <em>检索</em></h3>
-        <p>用户画像抽取、查询改写、混合检索（BM25 + 稠密向量 + 重排序），以及文心 App 生产级 SFT 数据合成。</p>
-        <div class="chips"><span class="chip">BM25</span><span class="chip">Qwen3-Embed</span><span class="chip">Reranker</span><span class="chip">SFT</span></div>
+        <span class="card-num">01 · 智能体与记忆</span>
+        <h3>Agent 系统与长期 <em>记忆</em></h3>
+        <p>企业微信的 BI Coding Agent、文心的生产级记忆：Prompt/Skill 编排、渐进式上下文、Tool Calling、画像抽取与大规模混合检索。</p>
+        <div class="chips"><span class="chip">Tool Calling</span><span class="chip">MCP</span><span class="chip">上下文</span><span class="chip">BM25+重排</span></div>
       </div>
 
       <div class="card" data-reveal data-od-id="card-rl">
@@ -898,8 +904,8 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
         </div>
         <span class="card-num">02 · 强化学习</span>
         <h3>LLM 的 <em>RL</em> 后训练</h3>
-        <p>GRPO / GSPO 策略优化、学习的 CTR 奖励模型、奖励黑客缓解，以及让训练跑起来的 verl + FSDP + vLLM rollout 管线。</p>
-        <div class="chips"><span class="chip">GRPO</span><span class="chip">GSPO</span><span class="chip">CTR-RM</span><span class="chip">verl</span></div>
+        <p>基于 verl 的 GRPO 偏好优化、点击偏好奖励模型、小模型蒸馏上线，以及让它们跑起来的分布式训练与推理管线。</p>
+        <div class="chips"><span class="chip">GRPO</span><span class="chip">CTR-RM</span><span class="chip">verl</span><span class="chip">vLLM</span></div>
       </div>
 
       <div class="card" data-reveal data-od-id="card-reasoning">
@@ -927,44 +933,44 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
     <div class="section-header">
       <span class="label" data-reveal>精选项目 <span class="ix">· Nº 03</span></span>
       <h2 class="display" data-reveal>我亲手<em>构建</em>、度量并<em>上线</em>的系统<span class="dot">。</span></h2>
-      <p class="lead" data-reveal style="color:rgba(247,241,222,0.6);max-width:46ch;">四个项目，横跨工业级 RL 训练、生产检索管线、蒸馏记忆召回与课程研究——每个都带一个真实提升的数字。</p>
+      <p class="lead" data-reveal style="color:rgba(247,241,222,0.6);max-width:46ch;">四个已交付项目，横跨企业微信的 Agent 编排、生产记忆与检索、个性化生成与 RL 后训练——每个都带一个真实提升的数字。</p>
     </div>
     <div class="studio-grid">
 
-      <div class="work-card" data-reveal data-od-id="work-grpo">
-        <div class="work-head"><span class="work-num">P · 01</span><span class="work-org">百度文心</span></div>
-        <h3>基于 GRPO 的 SUG 模型<em>优化</em></h3>
-        <span class="work-meta">2026.02 — 至今 · verl + FSDP + vLLM rollout</span>
-        <p>构建 CTR 驱动的奖励模型（Qwen3-Embedding + MLP），用 GSPO 训练建议生成策略。150 步收敛（GRPO 需 300 步），高质量建议率从 78.91% 提升到 96.00%。</p>
-        <div class="work-metric"><span class="big">+91%</span><span class="lbl">相对胜率提升 · 盲评 65.66% vs 34.34%</span></div>
-        <div class="work-chips"><span class="chip">GRPO</span><span class="chip">GSPO</span><span class="chip">CTR-RM</span><span class="chip">verl</span><span class="chip">vLLM</span></div>
+      <div class="work-card" data-reveal data-od-id="work-agent">
+        <div class="work-head"><span class="work-num">P · 01</span><span class="work-org">腾讯企业微信</span></div>
+        <h3>智能表格 BI Coding <em>Agent</em></h3>
+        <span class="work-meta">2026.06 — 至今 · Agent 模块算法负责人</span>
+        <p>按任务阶段路由的渐进式上下文架构（提示词字符数 −19.5%）、多轮上下文压缩与治理、Tool Calling，以及基于表结构与 Data Profile 的主动分析推荐 Query。</p>
+        <div class="work-metric"><span class="big">400K</span><span class="lbl">TPM 运行点 · 47.8 QPM · P99 10.4s</span></div>
+        <div class="work-chips"><span class="chip">Agent Workflow</span><span class="chip">上下文压缩</span><span class="chip">Tool Calling</span><span class="chip">自动化评测</span></div>
       </div>
 
       <div class="work-card" data-reveal data-od-id="work-retrieval">
         <div class="work-head"><span class="work-num">P · 02</span><span class="work-org">百度文心</span></div>
         <h3>用户记忆抽取与<em>混合</em>检索</h3>
-        <span class="work-meta">2025.12 — 2026.02</span>
-        <p>两级画像抽取管线 + 查询改写（有效改写率 81.7%），由 BM25 + Qwen3-Embedding + Qwen3-Reranker 混合检索支撑生产环境中的记忆模块。</p>
+        <span class="work-meta">2025.12 — 2026.02 · 已上线</span>
+        <p>两级画像抽象 + 画像维度子查询改写（有效改写率 81.7%），BM25 + Qwen3-Embedding 双路召回 + Qwen3-Reranker 精排；改写任务蒸馏至 Qwen3-4B 并上线。</p>
         <div class="work-metric"><span class="big">0.9643</span><span class="lbl">MRR · Recall@5 达 67.25%</span></div>
-        <div class="work-chips"><span class="chip">BM25</span><span class="chip">Qwen3-Embed</span><span class="chip">Qwen3-Reranker</span></div>
+        <div class="work-chips"><span class="chip">BM25</span><span class="chip">Qwen3-Embed</span><span class="chip">Qwen3-Reranker</span><span class="chip">蒸馏</span></div>
       </div>
 
-      <div class="work-card" data-reveal data-od-id="work-distill">
+      <div class="work-card" data-reveal data-od-id="work-guidance">
         <div class="work-head"><span class="work-num">P · 03</span><span class="work-org">百度文心</span></div>
-        <h3>个性化记忆召回与<em>改写</em></h3>
-        <span class="work-meta">2025.12 — 2026.01</span>
-        <p>将 Doubao-seed（教师）蒸馏到 Qwen3.5-2B（学生），用 5 步思维链处理 17.5 万标注样本——十分之一成本，逼近教师一致性。</p>
-        <div class="work-metric"><span class="big">72.7%</span><span class="lbl">一致性 · 推理成本仅 1/10</span></div>
-        <div class="work-chips"><span class="chip">蒸馏</span><span class="chip">CoT</span><span class="chip">17.5k 标注</span></div>
+        <h3>个性化主动推荐<em>引导语</em>生成</h3>
+        <span class="work-meta">2026.05 — 2026.06 · Qwen3-8B + vLLM</span>
+        <p>融合长期画像、短期兴趣、近期行为与最近问答生成用户状态摘要，产出 0–3 条自包含的下一步建议；闭集校验过滤来源失真、隐私风险与已完成事件。</p>
+        <div class="work-metric"><span class="big">0–3</span><span class="lbl">条建议 · 2 万蒸馏样本 · 全参数微调</span></div>
+        <div class="work-chips"><span class="chip">Qwen3-8B</span><span class="chip">SFT</span><span class="chip">vLLM</span><span class="chip">守卫</span></div>
       </div>
 
-      <div class="work-card" data-reveal data-od-id="work-qg">
-        <div class="work-head"><span class="work-num">P · 04</span><span class="work-org">课程项目</span></div>
-        <h3>知识检索 C 语言<em>题目生成</em></h3>
-        <span class="work-meta">2023.12 — 2024.06 · RAG + LoRA</span>
-        <p>BGE-M3 多路检索喂给 LoRA 微调的 Qwen2.5-14B 生成器，对生成题目做思维链/模式思维链双重验证，用于 C 语言练习。</p>
-        <div class="work-metric"><span class="big">2×</span><span class="lbl">验证 · CoT + PoT 双路径</span></div>
-        <div class="work-chips"><span class="chip">BGE-M3</span><span class="chip">LoRA</span><span class="chip">Qwen2.5-14B</span><span class="chip">CoT/PoT</span></div>
+      <div class="work-card" data-reveal data-od-id="work-grpo">
+        <div class="work-head"><span class="work-num">P · 04</span><span class="work-org">百度文心</span></div>
+        <h3>基于 GRPO 的 SUG 模型<em>优化</em></h3>
+        <span class="work-meta">2026.02 — 2026.06 · verl + Qwen3-1.7B</span>
+        <p>训练点击偏好奖励模型（排序准确率提升至 54%，多级负采样 + 混合排序损失），再基于 verl 在 13 万条线上数据上做 GRPO，融合格式、质控与偏好三类奖励。</p>
+        <div class="work-metric"><span class="big">+91%</span><span class="lbl">相对提升 · 优质率 78.91% → 96.00% · 盲评 65.66%</span></div>
+        <div class="work-chips"><span class="chip">GRPO</span><span class="chip">CTR-RM</span><span class="chip">verl</span><span class="chip">vLLM</span></div>
       </div>
 
     </div>
@@ -976,11 +982,11 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
   <div class="container">
     <div class="sec-rule">
       <span class="roman">IV.</span>
-      <span class="meta-grp"><span>论文 / 精选</span><span class="dot-mark">•</span><span><b>已发表与在审</b></span></span>
+      <span class="meta-grp"><span>论文 / 精选</span><span class="dot-mark">•</span><span><b>两篇一作</b></span></span>
       <span>004 / 008</span>
     </div>
     <div class="section-header">
-      <span class="label" data-reveal>精选论文与预印本 <span class="ix">· Nº 04</span></span>
+      <span class="label" data-reveal>精选论文 <span class="ix">· Nº 04</span></span>
       <h2 class="display" data-reveal>把<em>想法</em>写成<em>论证</em>的地方<span class="dot">.</span></h2>
     </div>
     <div class="pubs">
@@ -999,7 +1005,7 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
           </div>
         </div>
         <div class="pub-side">
-          <span class="pub-venue">ACL 2026</span>
+          <span class="pub-venue">ACL 2026 · CCF-A</span>
           <span class="pub-status accepted">已录用</span>
           <span class="pub-role">第一作者</span>
         </div>
@@ -1028,13 +1034,13 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
       <div class="pub-row" data-reveal data-od-id="pub-iii">
         <span class="pub-roman">iii.</span>
         <div class="pub-body">
-          <h3>Reasoning Along Temporal Paths: A Hybrid Transformer Architecture for Temporal Knowledge Graph Forecasting.</h3>
+          <h3>HTA: Temporal Reasoning Transformer with Temporal Context Encoding for Temporal Knowledge Graph Forecasting.</h3>
           <div class="pub-authors">宁英松 等</div>
-          <p class="pub-abstract">带多跳推理路径和 attention-mixer 的混合 Transformer——在 GDELT 上 MRR 相比前 SOTA +20%。</p>
+          <p class="pub-abstract">将查询历史沿时序推理路径构造成 ARTS 序列的混合 Transformer，配合关系感知时间上下文编码建模长程依赖——四个基准数据集 SOTA，GDELT MRR 提升 18.14 个百分点。</p>
         </div>
         <div class="pub-side">
-          <span class="pub-venue">ACL · 投稿</span>
-          <span class="pub-status review">在审</span>
+          <span class="pub-venue">EMNLP 2026</span>
+          <span class="pub-status accepted">已录用</span>
           <span class="pub-role">第一作者</span>
         </div>
       </div>
@@ -1084,7 +1090,7 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
           <span class="tl-when">2024.09 — 2027.06（预计）</span>
           <h5>计算机科学 硕士</h5>
           <span class="tl-org">东北大学 · 推荐免试（保研）</span>
-          <p>研究 LLM 记忆系统、检索、RL 后训练与时序知识图谱推理。</p>
+          <p>研究 Agent 系统、LLM 记忆、检索、RL 后训练与时序知识图谱推理。</p>
         </div>
         <div class="tl-item">
           <span class="tl-when">2020.09 — 2024.07</span>
@@ -1097,19 +1103,36 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
       <div class="ledger-col" data-reveal>
         <h4>经历 <span class="dot">•</span> Experience</h4>
         <div class="tl-item">
-          <span class="tl-when">2025.12 — 至今</span>
-          <h5>NLP 算法实习生</h5>
-          <span class="tl-org">百度 · 文心 App · 北京</span>
-          <p>负责长短时记忆模块：画像抽取、查询改写、混合检索、建议生成，以及 GRPO/GSPO 强化学习训练。</p>
+          <span class="tl-when">2026.06 — 至今</span>
+          <h5>算法实习生 · Agent 与 LLM 系统</h5>
+          <span class="tl-org">腾讯 · 企业微信（WXG）· 广州</span>
+          <p>负责智能表格 BI Coding Agent 的算法与 LLM 系统研发：Prompt/Skill 编排、上下文压缩、Tool Calling、主动 Query 推荐、自动化评测与推理服务治理。</p>
         </div>
         <div class="tl-item">
-          <span class="tl-when">持续中</span>
-          <h5>开源与竞赛</h5>
+          <span class="tl-when">2025.12 — 2026.06</span>
+          <h5>NLP 算法实习生</h5>
+          <span class="tl-org">百度 · 文心 App · 北京</span>
+          <p>负责文心 App Agent Memory 与生成推荐：记忆抽取、混合检索、小模型蒸馏与 GRPO 偏好优化。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-when">2020 — 至今</span>
+          <h5>竞赛与荣誉</h5>
           <span class="tl-org">CCCC · CCGC · MCM/ICM</span>
-          <p>多项国家级奖项；在程序设计与数学建模竞赛中持续参与。</p>
+          <p>连续三年获国家级奖项，覆盖计算机设计、计算机博弈与数学建模竞赛。</p>
         </div>
       </div>
 
+    </div>
+
+    <div class="toolkit" data-reveal>
+      <div class="ledger-col">
+        <h4>Agent 与 LLM 系统 <span class="dot">•</span> 专业技能</h4>
+        <div class="chips"><span class="chip">Agent Workflow</span><span class="chip">渐进式上下文</span><span class="chip">Tool Calling</span><span class="chip">MCP</span><span class="chip">上下文压缩</span><span class="chip">Session 状态</span><span class="chip">Sandbox</span><span class="chip">Langfuse / OpenTelemetry</span><span class="chip">自动化评测</span></div>
+      </div>
+      <div class="ledger-col">
+        <h4>算法与工程 <span class="dot">•</span> 工程栈</h4>
+        <div class="chips"><span class="chip">SFT</span><span class="chip">GRPO</span><span class="chip">Reward Model</span><span class="chip">Embedding / BM25 / Reranker / RAG</span><span class="chip">Qwen</span><span class="chip">vLLM</span><span class="chip">verl</span><span class="chip">Swift</span><span class="chip">Python</span><span class="chip">TypeScript / NestJS</span><span class="chip">并发压测</span></div>
+      </div>
     </div>
   </div>
 </section>
@@ -1128,9 +1151,11 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
       <p class="cn-sub" data-reveal style="display:none"></p>
     </div>
     <div class="news-list">
+      <div class="news-row" data-reveal><span class="news-when">2026 · 06</span><span class="news-kind work">工作</span><span class="news-body">加入 <b>腾讯 · 企业微信</b>，任算法实习生——负责智能表格 BI Coding Agent。</span></div>
+      <div class="news-row" data-reveal><span class="news-when">2026 · 06</span><span class="news-kind">论文</span><span class="news-body"><em>HTA</em> 被 <b>EMNLP 2026</b> 录用（第一作者）——混合时序 Transformer，GDELT MRR 提升 18.14 个百分点。</span></div>
       <div class="news-row" data-reveal><span class="news-when">2026 · 05</span><span class="news-kind milestone">札记</span><span class="news-body">个人主页在 Atelier 重新上线——<em>就是这一页。</em></span></div>
       <div class="news-row" data-reveal><span class="news-when">2026 · 04</span><span class="news-kind">论文</span><span class="news-body"><a href="https://aclanthology.org/2026.findings-acl.1471/" target="_blank" rel="noreferrer noopener"><em>Critic Rule Induction</em></a> 被 <b>ACL 2026</b> 录用（第一作者）——一个带生成器-判别器 LM 的对抗式规则归纳框架。</span></div>
-      <div class="news-row" data-reveal><span class="news-when">2026 · 02</span><span class="news-kind work">工作</span><span class="news-body">在百度启动新项目：<b>基于 GRPO 的 SUG 模型优化</b>。</span></div>
+      <div class="news-row" data-reveal><span class="news-when">2026 · 02</span><span class="news-kind work">工作</span><span class="news-body">在百度启动 <b>基于 GRPO 的 SUG 模型优化</b>——最终将双盲被选择率相对提升 91%。</span></div>
       <div class="news-row" data-reveal><span class="news-when">2025 · 12</span><span class="news-kind work">工作</span><span class="news-body">加入 <b>百度 / 文心 App</b>，任 NLP 算法实习生。</span></div>
       <div class="news-row" data-reveal><span class="news-when">2025 · 09</span><span class="news-kind">论文</span><span class="news-body"><a href="https://aclanthology.org/2025.findings-emnlp.1017/" target="_blank" rel="noreferrer noopener"><em>DLTKG</em></a> 被 <b>EMNLP 2025</b> 录用（共同作者）——基于扩散的历史演化路径去噪。</span></div>
       <div class="news-row" data-reveal><span class="news-when">2024 · 09</span><span class="news-kind milestone">里程碑</span><span class="news-body">通过推荐免试（保研）进入东北大学攻读硕士。</span></div>
@@ -1155,8 +1180,8 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
       <div class="laurel" data-reveal data-od-id="laurel-1">
         <span class="star">✦</span>
         <div class="laurel-body">
-          <h5>全国一等奖 · 中国大学生计算机大赛</h5>
-          <p>连续三年获全国一等奖。</p>
+          <h5>国家级奖项 · 中国大学生计算机设计大赛</h5>
+          <p>连续三年获国家级奖项（2020 – 至今）。</p>
         </div>
       </div>
       <div class="laurel" data-reveal data-od-id="laurel-2">
@@ -1169,15 +1194,15 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
       <div class="laurel" data-reveal data-od-id="laurel-3">
         <span class="star">✦</span>
         <div class="laurel-body">
-          <h5>优胜奖 · 美国大学生数学建模竞赛</h5>
+          <h5>H 奖 · 美国大学生数学建模竞赛</h5>
           <p>MCM / ICM ——在开放问题上做跨学科数学建模。</p>
         </div>
       </div>
       <div class="laurel" data-reveal data-od-id="laurel-4">
         <span class="star">✦</span>
         <div class="laurel-body">
-          <h5>沈阳市优秀学生</h5>
-          <p>沈阳市优秀学生 · 大学一等奖学金。</p>
+          <h5>辽宁省优秀毕业生</h5>
+          <p>辽宁省优秀毕业生 · 沈阳市优秀大学生。</p>
         </div>
       </div>
     </div>
@@ -1195,8 +1220,8 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
     <div class="cta-grid">
       <div data-reveal>
         <span class="label">开始一段对话 <span class="ix">· Nº 08</span></span>
-        <h2 class="display">关于<em>记忆、检索与强化学习</em>，随时欢迎交流<span class="dot">.</span></h2>
-        <p class="lead">无论是研究合作、实习沟通，还是对某篇论文的提问——门一直开着。邮箱是联系我最快的方式。</p>
+        <h2 class="display">关于<em>智能体、记忆与强化学习</em>，随时欢迎交流<span class="dot">.</span></h2>
+        <p class="lead">无论是 Agent 算法工程师的机会、研究合作，还是对某篇论文的提问——门一直开着。邮箱是联系我最快的方式。</p>
         <div class="cta-actions">
           <a class="btn btn-primary" href="https://inrstning.github.io/files/Yingsong_Ning_CV.pdf" target="_blank" rel="noreferrer noopener">
             下载简历（PDF）
@@ -1209,8 +1234,8 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
         </div>
         <div class="cta-foot">
           <span class="stamp">● 可联系</span>
-          <span>北京 · 沈阳</span>
-          <span style="margin-left:auto;">39.90° N · 116.40° E</span>
+          <span>广州 · 沈阳</span>
+          <span style="margin-left:auto;">23.13° N · 113.26° E</span>
         </div>
       </div>
       <div class="cta-art" data-reveal="right" data-od-id="cta-plate">
@@ -1233,7 +1258,7 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
           <text x="210" y="300" text-anchor="middle" font-family="Noto Serif SC, serif" font-size="26" fill="#ed6f5c" letter-spacing="6">来信</text>
           <g font-family="JetBrains Mono, monospace" font-size="9" fill="#5a5448">
             <text x="22" y="470">↳ drop a line</text>
-            <text x="22" y="488">memory · retrieval · RL</text>
+            <text x="22" y="488">agents · memory · RL</text>
           </g>
         </svg>
         <div class="ribbon">YN &nbsp;·&nbsp; FIN.</div>
@@ -1248,8 +1273,8 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="#top" class="brand"><span class="brand-mark">宁</span><span>Yingsong Ning</span></a>
-        <p>研究大语言模型 <b>记忆、检索与强化学习</b> 的 NLP 研究者。东北大学硕士在读；百度文心实习生。ACL 2026 一作。</p>
-        <a class="foot-cta" href="https://inrstning.github.io/files/Yingsong_Ning_CV.pdf" target="_blank" rel="noreferrer noopener">下载简历 <span class="meta">PDF · EN · 2026</span></a>
+        <p>构建大语言模型 <b>智能体、记忆、检索与强化学习</b> 系统的 Agent 算法工程师 / NLP 研究者。东北大学硕士在读；腾讯企业微信算法实习生，此前于百度文心。ACL 2026 与 EMNLP 2026 一作。</p>
+        <a class="foot-cta" href="https://inrstning.github.io/files/Yingsong_Ning_CV.pdf" target="_blank" rel="noreferrer noopener">下载简历 <span class="meta">PDF · 2026.09</span></a>
       </div>
       <div class="foot-col">
         <h5>站点</h5>
@@ -1265,7 +1290,7 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
         <ul>
           <li><a href="https://github.com/Inrstning" target="_blank" rel="noreferrer noopener">GitHub · @Inrstning</a></li>
           <li><a href="mailto:inrstning@gmail.com">inrstning@gmail.com</a></li>
-          <li><a href="https://inrstning.github.io/files/Yingsong_Ning_CV.pdf" target="_blank" rel="noreferrer noopener">简历（PDF · EN）</a></li>
+          <li><a href="https://inrstning.github.io/files/Yingsong_Ning_CV.pdf" target="_blank" rel="noreferrer noopener">简历（PDF · 2026.09）</a></li>
           <li><a href="https://scholar.google.com" target="_blank" rel="noreferrer noopener">Scholar · 敬请期待</a></li>
         </ul>
       </div>
@@ -1274,7 +1299,7 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
         <ul>
           <li><span style="color:var(--ink-mute);">字体 · Inter Tight / Playfair</span></li>
           <li><span style="color:var(--ink-mute);">构建 · Atelier Zero</span></li>
-          <li><span style="color:var(--ink-mute);">更新 · MMXXVI · 五月</span></li>
+          <li><span style="color:var(--ink-mute);">更新 · MMXXVI · 九月</span></li>
           <li><a href="/">English version →</a></li>
         </ul>
       </div>
@@ -1282,8 +1307,8 @@ footer { border-top: 1px solid var(--line); padding: 80px 0 0; background: var(-
     <div class="foot-bottom">
       <span><span class="pulse"></span>● <b style="color:var(--ink);">宁英松 Yingsong Ning</b> · © 2026 · Vol. 01 / 第 26 期</span>
       <span class="right">
-        <span>北京 · 沈阳</span>
-        <span>39.90° N · 116.40° E</span>
+        <span>广州 · 沈阳</span>
+        <span>23.13° N · 113.26° E</span>
         <span style="color:var(--coral);">♥ MMXXVI</span>
       </span>
     </div>
