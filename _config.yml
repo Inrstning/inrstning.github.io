@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Yingsong Ning"
 title_separator          : "-"
 name                     : &name "Yingsong Ning"
-description              : &description "M.S. student at Northeastern University. Working on LLM memory, retrieval, RL for LLMs, and temporal knowledge graph reasoning."
+description              : &description "M.S. student at Northeastern University (Class of 2027). Working on LLM agents, user memory and retrieval, RL post-training, and temporal knowledge graph reasoning. Previously algorithm intern at Tencent WeCom and Baidu Wenxin."
 url                      : https://inrstning.github.io
 baseurl                  : ""
 repository               : "Inrstning/inrstning.github.io"
@@ -25,9 +25,9 @@ author:
   avatar           : "profile.jpg"   # TODO: 把头像放到 images/profile.jpg
   name             : "Yingsong Ning"
   pronouns         :
-  bio              : "M.S. student @ NEU. NLP / LLM Memory / RL for LLMs / Temporal KG."
-  location         : "Beijing & Shenyang, China"
-  employer         : "Northeastern University; Baidu (NLP Intern)"
+  bio              : "M.S. student @ NEU (2027). LLM Agents / Memory & Retrieval / RL post-training / Temporal KG."
+  location         : "Shenyang, China"
+  employer         : "Northeastern University"
   uri              :
   email            : "inrstning@gmail.com"
 

@@ -5,7 +5,7 @@ collection: portfolio
 date: 2026-03-01
 ---
 
-**Role:** Algorithm lead · **Org:** Baidu / Wenxin App · **Timeline:** 2026.02 – Present
+**Role:** Algorithm lead · **Org:** Baidu / Wenxin App · **Timeline:** 2026.02 – 2026.06
 
 ## Problem
 

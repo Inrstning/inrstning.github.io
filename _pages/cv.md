@@ -9,36 +9,36 @@ redirect_from:
 
 {% include base_path %}
 
-📄 **[Download PDF version](/files/Yingsong_Ning_CV.pdf)** — last updated 2026.04 (Chinese)
+📄 **[Download PDF version](/files/Yingsong_Ning_CV.pdf)** — last updated 2026.12 (Chinese)
 
 Education
 ======
-* **M.S. in Computer Science**, Northeastern University (China), 2024.09 – 2027.06 (expected). Admitted by recommendation (保研).
-* **B.S. in Computer Science**, Shenyang Jianzhu University, 2020.09 – 2024.07.
+* **M.S. in Computer Science and Technology**, Northeastern University (China), 2024.09 – 2027.07 (expected). Admitted by recommendation (保研).
+* **B.Eng. in Computer Science and Technology**, Shenyang Jianzhu University, 2020.10 – 2024.06.
 
 Experience
 ======
-* **2025.12 – Present** — **NLP Algorithm Intern**, Baidu Online Network Technology (Beijing) Co., Ltd., *Wenxin App* (文心 App).
-  * Own the long / short-term memory module: extraction, retrieval, rewriting; supports personalized dialog and recommendation.
-  * Lead modules: short-term profile extraction, long-term query rewriting & retrieval, personalized memory recall & rewriting, follow-up suggestion generation.
-  * Stacks: LLM data synthesis, SFT, vector retrieval, RLHF (GRPO/GSPO).
+* **2026.06 – 2026.10** — **Algorithm Intern**, Tencent, *WeCom* (企业微信), Guangzhou.
+  * Smart-Sheets data-analysis agent: table-conversion trajectory SFT (task success 20% → 80%) with fake-success detection and LLM-as-a-Judge evals; Fast/Expert routing (first-round handoff 32.4% → 71.6%); multi-turn state reliability (CAS writes, zero lost edits over 90 conflict replays).
+  * Proactive analysis query recommendation: cold-start strategy and input ablation (10,819 → 1,306 tokens, −87.9%); load testing to a 400K TPM / 47.8 QPM / P99 20.4s operating point; revision-keyed caching (cache-miss load P50 6.21s, −32.1%).
+  * Took part in agentic GRPO training, designing the rubric rewards.
+* **2025.12 – 2026.06** — **NLP Algorithm Intern**, Baidu, *Wenxin App* (文心 App), Beijing.
+  * User memory extraction and retrieval: two-level profile extraction, Self-Query rewriting (81.7% effective), rewriter distilled to Qwen3-4B and shipped; BM25 + Qwen3-Embedding + Qwen3-Reranker hybrid retrieval (Recall@5 67.25%), shipped to full traffic.
+  * Follow-up suggestion (SUG) GRPO: click-preference reward model (ranking accuracy 54%), GRPO on verl over 130K online samples for Qwen3-1.7B; high-quality rate 78.91% → 96.00%, blind-eval win rate 65.66% (+91% relative).
 
 Skills
 ======
-* **LLMs & frameworks** — Qwen, LLaMA; end-to-end pipeline of data construction → fine-tuning → merging → quantization → deployment.
-* **Training stack** — LLaMA-Factory, ModelScope Swift, DeepSpeed, LoRA, vLLM, DPO, verl (GRPO/GSPO), FSDP.
-* **Retrieval & RAG** — BGE Embedding, BM25, RRF fusion, Reranker, LlamaIndex; SFT data synthesis; CoT / PoT verification.
-* **Transformer internals** — self-attention, positional encoding, multi-head; attention-mixer designs.
-* **Engineering** — Python, multi-threading & concurrency, Flask, pandas, openpyxl, automated evaluation pipelines.
-* **Languages** — Chinese (native); English (CET-4 / CET-6).
+* **Agent & LLM systems** — tool calling and task routing, context governance, RAG / user memory, trajectory SFT / GRPO post-training, reward modeling, reliability evaluation.
+* **Engineering** — Python, TypeScript / NestJS; fine-tuning and distillation, verl, vLLM, ms-swift, automated evaluation, serving and load testing.
+* **Languages** — Chinese (native); English (CET-6).
 
 Awards
 ======
-* National First Prize, **China Collegiate Computing Contest** (3 consecutive years).
-* National First Prize, **China Collegiate Computer Games Championship** (3 consecutive years).
-* Honorable Mention, **MCM/ICM** (Mathematical Contest in Modeling).
-* Outstanding University Student of Shenyang City.
-* University First-class Scholarship; Outstanding Communist Youth League Member; Outstanding Volunteer.
+* Outstanding Graduate of Liaoning Province; Outstanding University Student of Shenyang City.
+* National Encouragement Scholarship; University First-class Scholarship.
+* **China Collegiate Computer Games Championship** — three national first prizes (2023).
+* **China Collegiate Computer Design Contest** — national awards, three consecutive years (2021–2023).
+* Honorable Mention, **MCM/ICM**.
 
 Publications
 ======
@@ -66,4 +66,5 @@ Teaching
 
 Service and leadership
 ======
-* Reviewer / volunteer activities — *to be added*.
+* Northeastern University — graduate Party branch secretary; deputy director, new-media center of the school graduate student union.
+* Shenyang Jianzhu University — class monitor; president of the student union.
