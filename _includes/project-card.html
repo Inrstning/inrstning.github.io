@@ -1,0 +1,17 @@
+{%- comment -%} One project card. Params: item (a _portfolio document). Uses `lang`, `t`. {%- endcomment -%}
+{%- assign it = include.item -%}
+{%- assign hl = include.level | default: 3 -%}
+<article class="project surface lift" data-reveal>
+  <div class="project-top"><span class="org org-{{ it.org }}"><i aria-hidden="true"></i>{{ it.org_label[lang] | default: it.org_label }}</span><span class="when">{{ it.when }}</span></div>
+  <h{{ hl }}>{{ it.card_title[lang] | default: it.title }}</h{{ hl }}>
+  <span class="role">{{ it.role[lang] | default: it.role }}</span>
+  <p>{{ it.summary[lang] | default: it.summary }}</p>
+  {%- if it.metric %}
+  <div class="metric"><span class="metric-num">{{ it.metric.num }}</span><span class="metric-label">{{ it.metric.label[lang] | default: it.metric.label }}</span></div>
+  {%- endif %}
+  <div class="project-foot">
+    {%- assign chips = it.chips[lang] | default: it.chips %}
+    <div class="chips">{% for c in chips %}<span class="chip">{{ c }}</span>{% endfor %}</div>
+    <a class="more" href="{{ it.url | relative_url }}"{% if lang != "en" %} hreflang="en"{% endif %}>{{ t.details }} ›</a>
+  </div>
+</article>

@@ -1,0 +1,86 @@
+# Interface strings. Page language comes from `lang:` in front matter (en | zh).
+en:
+  html_lang: en
+  skip: Skip to content
+  home_url: /
+  to_top: back to top
+  alt_lang: { label: 中文, url: /zh/, hreflang: zh-CN }
+  cv_short: PDF
+  download_cv: Download CV
+  email: Email
+  more: Details
+  details: Details
+  bibtex_short: Details & BibTeX
+  sections_label: Sections
+  project_count: Internship projects
+  paper_count: First-author papers
+  internship_count: Internships
+  home_nav:
+    - { label: Projects, href: "#projects" }
+    - { label: Papers, href: "#papers" }
+    - { label: Experience, href: "#experience" }
+    - { label: News, href: "#news" }
+    - { label: Contact, href: "#contact" }
+  site_nav:
+    - { label: Home, url: / }
+    - { label: Publications, url: /publications/ }
+    - { label: Projects, url: /portfolio/ }
+    - { label: CV, url: /cv/ }
+  footer_nav:
+    - { label: 中文版, url: /zh/ }
+    - { label: Publications, url: /publications/ }
+    - { label: Projects, url: /portfolio/ }
+    - { label: CV, url: /cv/ }
+  updated: Updated
+  education: Education
+  internships: Internships
+  first_author: First author
+  bibtex: BibTeX
+  cite: Cite
+  copy: Copy
+  copied: Copied
+  all_papers: All papers
+  all_projects: All projects
+
+zh:
+  html_lang: zh-CN
+  skip: 跳到正文
+  home_url: /zh/
+  to_top: 回到顶部
+  alt_lang: { label: EN, url: /, hreflang: en }
+  cv_short: PDF 简历
+  download_cv: 下载简历
+  email: 邮件联系
+  more: 详情
+  details: 英文详情
+  bibtex_short: 详情与引用
+  sections_label: 页面导航
+  project_count: 实习项目
+  paper_count: 第一作者论文
+  internship_count: 实习经历
+  home_nav:
+    - { label: 项目, href: "#projects" }
+    - { label: 论文, href: "#papers" }
+    - { label: 履历, href: "#experience" }
+    - { label: 动态, href: "#news" }
+    - { label: 联系, href: "#contact" }
+  site_nav:
+    - { label: 首页, url: /zh/ }
+    - { label: 论文, url: /publications/ }
+    - { label: 项目, url: /portfolio/ }
+    - { label: CV, url: /cv/ }
+  footer_nav:
+    - { label: English, url: / }
+    - { label: 论文列表（英文）, url: /publications/ }
+    - { label: 项目详情（英文）, url: /portfolio/ }
+    - { label: CV 页面（英文）, url: /cv/ }
+  updated: 更新于
+  education: 教育背景
+  internships: 实习经历
+  first_author: 第一作者
+  bibtex: BibTeX
+  cite: 引用
+  copy: 复制
+  copied: 已复制
+  all_papers: 全部论文
+  all_projects: 全部项目

@@ -1,0 +1,21 @@
+---
+layout: base
+---
+{%- assign lang = page.lang | default: "en" -%}
+<section class="section page-top">
+  <div class="container narrow">
+    <a class="back" href="{{ '/portfolio/' | relative_url }}">{% include icon.html name="arrow-left" %}Projects</a>
+    <div class="project-top"><span class="org org-{{ page.org }}"><i aria-hidden="true"></i>{{ page.org_label.en | default: page.org_label }}</span><span class="when">{{ page.when }}</span></div>
+    <h1 class="h1">{{ page.title }}</h1>
+    <p class="lead">{{ page.role.en | default: page.role }}</p>
+    {%- if page.metric %}
+    <div class="metric metric-hero surface"><span class="metric-num">{{ page.metric.num }}</span><span class="metric-label">{{ page.metric.label.en | default: page.metric.label }}</span></div>
+    {%- endif %}
+    {%- assign chips = page.chips.en | default: page.chips %}
+    <div class="chips">{% for c in chips %}<span class="chip">{{ c }}</span>{% endfor %}</div>
+
+    <article class="doc surface prose">
+      {{ content }}
+    </article>
+  </div>
+</section>

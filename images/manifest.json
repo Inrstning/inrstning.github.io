@@ -1,23 +1,19 @@
 ---
 layout: none
 permalink: /images/manifest.json
+sitemap: false
 ---
 {
-	"name": {{ site.title | jsonify }},
-	"short_name": {{ site.name | jsonify }},
-	"description": {{ site.description | jsonify }},
-	"start_url": "{{ site.baseurl | default: '/' }}",
-	"lang": {{ site.locale | default: "en" | jsonify }},
-	"icons": [
-		{
-			"src": "/images/favicon-192x192.png",
-			"sizes": "192x192",
-			"type": "image/png"
-		},
-		{
-			"src": "/images/favicon-512x512.png",
-			"sizes": "512x512",
-			"type": "image/png"
-		}
-	]
+  "name": {{ site.title | jsonify }},
+  "short_name": "Y. Ning",
+  "description": {{ site.description | jsonify }},
+  "start_url": "{{ '/' | relative_url }}",
+  "lang": "en",
+  "display": "browser",
+  "background_color": "#f2f2f7",
+  "theme_color": "#f2f2f7",
+  "icons": [
+    { "src": "{{ '/images/favicon-192x192.png' | relative_url }}", "sizes": "192x192", "type": "image/png" },
+    { "src": "{{ '/images/favicon-512x512.png' | relative_url }}", "sizes": "512x512", "type": "image/png" }
+  ]
 }

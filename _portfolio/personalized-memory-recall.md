@@ -1,11 +1,16 @@
 ---
-title: "Personalized Memory Recall & Rewriting"
-excerpt: "Doubao-seed teacher → Qwen3.5-2B student distillation with 5-step CoT (175k labels). 72.7% consistency vs. online LLM at ~1/10 the cost. Validates 2B-replaces-large-model deployment."
-collection: portfolio
+title: "Wenxin App — Personalized Memory Recall & Rewriting"
+excerpt: "Teacher–student distillation with a 5-step CoT (175K labels) into a 2B model: 72.7% consistency with the online large model on 1,131 cases, validating a small-model replacement for memory filtering."
 date: 2026-01-01
+featured: false
+order: 5
+org: baidu
+org_label: { en: "Baidu · Wenxin App", zh: "百度 · 文心 App" }
+when: "2025.12 – 2026.01"
+role: { en: "Algorithm lead", zh: "算法负责人" }
+metric: { num: "72.7%", short: { en: "consistency", zh: "一致率" }, label: { en: "consistency with the online large model", zh: "与线上大模型一致率" } }
+chips: [Distillation, CoT, ms-swift, Evaluation]
 ---
-
-**Role:** Algorithm lead · **Org:** Baidu / Wenxin App · **Timeline:** 2025.12 – 2026.01
 
 ## Problem
 

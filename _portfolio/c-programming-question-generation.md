@@ -1,11 +1,15 @@
 ---
 title: "Knowledge-Retrieval based C-Programming Question Generation"
-excerpt: "RAG (BGE-M3 multi-route) + LoRA-finetuned Qwen2.5-14B + dual CoT/PoT verification. Ensures knowledge-grounded, compilable C-programming questions."
-collection: portfolio
+excerpt: "RAG (BGE-M3 multi-route retrieval) + LoRA-tuned Qwen2.5-14B + dual CoT / PoT verification, producing knowledge-grounded, compilable C-programming questions."
 date: 2024-06-01
+featured: false
+order: 6
+org: school
+org_label: { en: "Undergraduate project", zh: "本科项目" }
+when: "2023.12 – 2024.06"
+role: { en: "Project lead", zh: "项目负责人" }
+chips: [RAG, BGE-M3, LoRA, CoT / PoT]
 ---
-
-**Role:** Project lead · **Timeline:** 2023.12 – 2024.06
 
 ## Problem
 
@@ -27,4 +31,4 @@ Single-model question generation suffers from knowledge omission, uncontrollable
 
 ## Outcome
 
-End-to-end pipeline produces **knowledge-grounded, syntactically correct, executable C-programming questions** suitable for educational use.
+Produces **knowledge-grounded, syntactically valid, compilable C-programming questions** across targeted curriculum topics.

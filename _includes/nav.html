@@ -1,0 +1,29 @@
+<header class="nav glass{% unless page.home %} nav--site{% endunless %}">
+  <a class="brand" href="{% if page.home %}#top{% else %}{{ t.home_url | relative_url }}{% endif %}">
+    <span class="brand-mark" aria-hidden="true">宁</span>
+    <span translate="no">{{ p.name[lang] }} <span class="brand-sub">· {{ p.alt_name[lang] }}</span></span>{% if page.home %}<span class="sr-only"> — {{ t.to_top }}</span>{% endif %}
+  </a>
+  <nav class="nav-links" aria-label="{{ t.sections_label }}">
+    {%- if page.home -%}
+      {%- for item in t.home_nav %}
+    <a href="{{ item.href }}">{{ item.label }}</a>
+      {%- endfor -%}
+    {%- else -%}
+      {%- for item in t.site_nav -%}
+        {%- assign current = nil -%}
+        {%- if page.url == item.url -%}
+          {%- assign current = "page" -%}
+        {%- elsif page.collection == "publications" and item.url == "/publications/" -%}
+          {%- assign current = "location" -%}
+        {%- elsif page.collection == "portfolio" and item.url == "/portfolio/" -%}
+          {%- assign current = "location" -%}
+        {%- endif %}
+    <a href="{{ item.url | relative_url }}"{% if current %} class="active" aria-current="{{ current }}"{% endif %}>{{ item.label }}</a>
+      {%- endfor -%}
+    {%- endif %}
+  </nav>
+  <div class="nav-side">
+    <a class="btn btn-sm btn-plain" href="{{ t.alt_lang.url | relative_url }}" hreflang="{{ t.alt_lang.hreflang }}" lang="{{ t.alt_lang.hreflang }}">{{ t.alt_lang.label }}</a>
+    <a class="btn btn-sm btn-primary" href="{{ p.cv_pdf | relative_url }}" target="_blank" rel="noopener">{{ t.cv_short }}</a>
+  </div>
+</header>

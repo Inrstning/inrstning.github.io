@@ -1,14 +1,34 @@
 ---
-layout: archive
-title: "Portfolio"
+layout: page
+title: Projects
+eyebrow: Selected work
+lead: "Internship work at Tencent WeCom and Baidu Wenxin App alongside earlier projects — problem framing, system design, and measured outcomes."
 permalink: /portfolio/
-author_profile: true
 ---
+{%- assign lang = "en" -%}
+{%- assign t = site.data.i18n[lang] -%}
+{%- assign featured = site.portfolio | where: "featured", true | sort: "order" -%}
+{%- assign earlier = site.portfolio | where: "featured", false | sort: "order" -%}
+<div class="grid-2">
+  {%- for it in featured %}
+  {% include project-card.html item=it level=2 %}
+  {%- endfor %}
+</div>
 
-{% include base_path %}
-
-
-{% for post in site.portfolio %}
-  {% include archive-single.html %}
-{% endfor %}
-
+{%- if earlier.size > 0 %}
+<div class="section-head subhead">
+  <h2 class="h3" data-reveal>Earlier work</h2>
+</div>
+<div class="grid-2">
+  {%- for it in earlier %}
+  <a class="mini surface lift" href="{{ it.url | relative_url }}" data-reveal>
+    <div class="project-top"><span class="org org-{{ it.org }}"><i aria-hidden="true"></i>{{ it.org_label.en }}</span><span class="when">{{ it.when }}</span></div>
+    <h3>{{ it.title }}</h3>
+    <p>{{ it.excerpt | strip_html | strip_newlines }}</p>
+    {%- if it.metric %}
+    <div class="mini-metric"><b>{{ it.metric.num }}</b> <span>{{ it.metric.label.en | default: it.metric.label }}</span></div>
+    {%- endif %}
+  </a>
+  {%- endfor %}
+</div>
+{%- endif %}

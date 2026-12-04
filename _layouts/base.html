@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+{%- assign lang = page.lang | default: "en" -%}
+{%- assign t = site.data.i18n[lang] -%}
+{%- assign p = site.data.profile -%}
+{%- if page.home -%}
+  {%- assign doc_title = p.meta.title[lang] -%}
+  {%- assign doc_desc = p.meta.description[lang] -%}
+{%- else -%}
+  {%- capture doc_title %}{{ page.title | strip_html }} · {{ p.name[lang] }}{% endcapture -%}
+  {%- assign doc_desc = page.description | default: page.excerpt | default: page.lead | default: site.description | strip_html | strip_newlines | truncate: 220 -%}
+{%- endif -%}
+<html lang="{{ t.html_lang }}">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>{{ doc_title }}</title>
+<meta name="description" content="{{ doc_desc | escape }}" />
+<meta name="author" content="{{ site.author.name }}" />
+<link rel="canonical" href="{{ page.url | absolute_url }}" />
+<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+<meta property="og:type" content="{% if page.home %}profile{% else %}article{% endif %}" />
+<meta property="og:site_name" content="{{ site.title }}" />
+<meta property="og:title" content="{{ doc_title | escape }}" />
+<meta property="og:description" content="{% if page.home %}{{ p.meta.og_description[lang] }}{% else %}{{ doc_desc | escape }}{% endif %}" />
+<meta property="og:url" content="{{ page.url | absolute_url }}" />
+<meta property="og:image" content="{{ '/images/og-card.png' | absolute_url }}" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+{%- if page.home %}
+<link rel="alternate" hreflang="en" href="{{ '/' | absolute_url }}" />
+<link rel="alternate" hreflang="zh-CN" href="{{ '/zh/' | absolute_url }}" />
+<link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}" />
+{%- endif %}
+<link rel="icon" type="image/svg+xml" href="{{ '/images/favicon.svg' | relative_url }}" />
+<link rel="icon" type="image/png" sizes="32x32" href="{{ '/images/favicon-32x32.png' | relative_url }}" />
+<link rel="apple-touch-icon" sizes="180x180" href="{{ '/images/apple-touch-icon-180x180.png' | relative_url }}" />
+<link rel="manifest" href="{{ '/images/manifest.json' | relative_url }}" />
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}" />
+<link rel="stylesheet" href="{{ '/assets/css/navigation.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}" />
+{%- if page.home %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "{{ p.name.en }}",
+  "alternateName": "{{ p.name.zh }}",
+  "url": "{{ '/' | absolute_url }}",
+  "email": "mailto:{{ p.email }}",
+  "jobTitle": "Agent Algorithm Engineer",
+  "affiliation": { "@type": "CollegeOrUniversity", "name": "Northeastern University (China)" },
+  "alumniOf": [{ "@type": "CollegeOrUniversity", "name": "Shenyang Jianzhu University" }],
+  "knowsAbout": ["Large language models", "LLM agents", "Retrieval-augmented generation", "Reinforcement learning", "Temporal knowledge graphs"],
+  "sameAs": ["https://github.com/{{ p.github }}"]
+}
+</script>
+{%- endif %}
+</head>
+<body>
+<a class="skip-link" href="#main">{{ t.skip }}</a>
+
+{% include nav.html %}
+<div class="scroll-edge" aria-hidden="true"></div>
+
+<main id="main">
+{{ content }}
+</main>
+
+{% include footer.html %}
+
+<script src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}" defer></script>
+</body>
+</html>

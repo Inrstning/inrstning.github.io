@@ -1,0 +1,233 @@
+# Single source for the homepage (/ and /zh/) and the CV page (/cv/).
+# Bilingual fields are { en: ..., zh: ... }; a plain string is used for both languages.
+# Projects and papers shown on the homepage come from _portfolio/ and _publications/
+# (items with `featured: true`, ordered by `order`).
+# Keep facts in sync with the current résumé PDF in files/.
+
+name: { en: Yingsong Ning, zh: 宁英松 }
+alt_name: { en: 宁英松, zh: Yingsong Ning }
+email: inrstning@gmail.com
+github: Inrstning
+cv_pdf: /files/Yingsong_Ning_CV.pdf
+updated: { en: December 2026, zh: 2026 年 12 月 }
+
+meta:
+  title:
+    en: "Yingsong Ning (宁英松) — Agent Algorithm Engineer & NLP Researcher"
+    zh: "宁英松 · Agent 算法工程师（智能体 / 记忆检索 / RL）"
+  description:
+    en: "Yingsong Ning (宁英松) — M.S. student at Northeastern University (Class of 2027). Previously algorithm intern at Tencent WeCom and Baidu Wenxin, working on LLM agents, memory retrieval, and RL post-training. First-author papers in Findings of ACL 2026 and Findings of EMNLP 2026."
+    zh: "宁英松 — 东北大学计算机硕士（2027 届），Agent 算法工程师。曾在腾讯企业微信、百度文心 App 实习，方向为大模型智能体、记忆检索与强化学习后训练。发表三篇一作论文，含 Findings of ACL 2026 与 Findings of EMNLP 2026。"
+  og_description:
+    en: "LLM agents, memory retrieval, and RL post-training."
+    zh: "大模型智能体、记忆检索与强化学习后训练。"
+
+hero:
+  eyebrow:
+    en: "Open to 2027 full-time LLM / Agent roles"
+    zh: "2027 届 · 寻找大模型算法 / Agent 研发岗位"
+  tagline:
+    en: "Agent algorithm engineer working on LLM agents, memory retrieval, and RL post-training."
+    zh: 'Agent 算法工程师，专注<span class="nobr">大模型智能体</span>、<span class="nobr">记忆检索</span>与<span class="nobr">强化学习后训练</span>。'
+  lead:
+    en: "M.S. in Computer Science at Northeastern University (2027). Previously algorithm intern at <b>Tencent WeCom</b> and <b>Baidu Wenxin App</b>. Three first-author papers, including <b>Findings of ACL 2026</b> and <b>Findings of EMNLP 2026</b>."
+    zh: "东北大学计算机硕士在读（2027 届），曾在 <b>腾讯企业微信</b> 和 <b>百度文心 App</b> 实习。现有 3 篇一作论文，含 <b>Findings of ACL 2026</b> 与 <b>Findings of EMNLP 2026</b>。"
+
+# ---------- homepage overview and skills ----------
+overview:
+  label: { en: "At a glance", zh: "一览" }
+  projects:
+    title: { en: Projects, zh: 代表项目 }
+    note: { en: "4 internship projects", zh: "两段实习 · 4 个项目" }
+  papers:
+    title: { en: Papers, zh: 论文 }
+    note: { en: "3 first-author", zh: "3 篇一作" }
+  tech:
+    title: { en: Tech, zh: 技术栈 }
+    groups:
+      - label: { en: Agents, zh: 智能体 }
+        chips: { en: [Tool Calling, Task Routing, Context Governance, LLM-as-a-Judge], zh: [Tool Calling, 任务路由, 上下文治理, LLM-as-a-Judge] }
+      - label: { en: Post-training, zh: 后训练 }
+        chips: { en: [Trajectory SFT, GRPO, Reward Modeling, Distillation], zh: [轨迹 SFT, GRPO, 奖励建模, 蒸馏] }
+      - label: { en: Retrieval & memory, zh: 检索与记忆 }
+        chips: { en: [RAG, BM25, Embedding, Reranker, User Profiles], zh: [RAG, BM25, Embedding, Reranker, 用户画像] }
+      - label: { en: Stack, zh: 工程栈 }
+        chips: { en: [Python, verl, vLLM, ms-swift, Qwen, TypeScript / NestJS, Load Testing], zh: [Python, verl, vLLM, ms-swift, Qwen, TypeScript / NestJS, 并发压测] }
+  timeline:
+    title: { en: Experience, zh: 经历 }
+    items:
+      - org: { en: "Tencent · WeCom", zh: "腾讯 · 企业微信" }
+        role: { en: "Algorithm Intern", zh: "算法实习生" }
+        when: "2026.06 – 2026.10"
+        dot: tencent
+      - org: { en: "Baidu · Wenxin App", zh: "百度 · 文心 App" }
+        role: { en: "NLP Algorithm Intern", zh: "自然语言处理算法实习生" }
+        when: "2025.12 – 2026.06"
+        dot: baidu
+      - org: { en: "Northeastern University", zh: "东北大学" }
+        role: { en: "M.S., Computer Science", zh: "计算机硕士" }
+        when: "2024.09 – 2027.07"
+        dot: school
+      - org: { en: "Shenyang Jianzhu University", zh: "沈阳建筑大学" }
+        role: { en: "B.Eng., Computer Science", zh: "计算机学士" }
+        when: "2020.10 – 2024.06"
+        dot: school
+    honours:
+      en: "Outstanding Graduate of Liaoning · 3 national first prizes, Computer Games Contest (2023)"
+      zh: "辽宁省优秀毕业生 · 计算机博弈大赛全国一等奖 ×3（2023）"
+
+projects:
+  eyebrow: { en: Selected projects, zh: 代表项目 }
+  title: { en: "Internship &amp; production work.", zh: "实习与落地项目" }
+  lead:
+    en: "Four main projects from internships at Tencent WeCom and Baidu Wenxin App, covering agent routing, inference caching, memory retrieval, and GRPO."
+    zh: "来自腾讯企业微信和百度文心 App 两段实习的四个主力项目，覆盖数据分析 Agent、冷启动推荐、记忆检索与强化学习优化。"
+
+papers:
+  eyebrow: { en: Publications, zh: 科研成果 }
+  title: { en: "Research publications.", zh: "发表论文" }
+  lead:
+    en: "Primarily focused on temporal knowledge graph reasoning (rule induction with generator–critic LMs, temporal Transformers, and diffusion denoising), plus an earlier robotics paper."
+    zh: "研究方向以时序知识图谱推理为主（基于语言模型的规则归纳、时序 Transformer 与扩散去噪），另有一篇本科阶段巡检机器人论文。"
+
+experience:
+  eyebrow: { en: Experience, zh: 教育与实习 }
+  title: { en: "Education &amp; internships.", zh: "教育与实习经历" }
+  education:
+    - when: { en: "2024.09 – 2027.07 (expected)", zh: "2024.09 – 2027.07（预计）" }
+      title: { en: "M.S. in Computer Science and Technology", zh: "计算机科学与技术 · 硕士研究生" }
+      where: { en: "Northeastern University (China) · recommended admission", zh: "东北大学 · 推荐免试" }
+      body: { en: "Research on temporal knowledge graph reasoning, alongside engineering practice in LLM agents, memory retrieval, and RL post-training.", zh: "研究时序知识图谱推理，同时投入大模型 Agent、记忆检索与 RL 后训练工程实践。" }
+    - when: "2020.10 – 2024.06"
+      title: { en: "B.Eng. in Computer Science and Technology", zh: "计算机科学与技术 · 工学学士" }
+      where: { en: "Shenyang Jianzhu University", zh: "沈阳建筑大学" }
+      body: { en: "Undergraduate work on embedded patrol robotics and RAG-based C programming question generation.", zh: "本科期间做过树莓派巡检机器人与基于检索增强的 C 语言自动出题系统。" }
+  service:
+    label: { en: "Campus leadership", zh: "学生工作" }
+    body:
+      en: "Graduate Party branch secretary and deputy director of the graduate union new-media center at NEU; student union president and class monitor at SJZU."
+      zh: "东北大学研究生党支部书记、学院研会新媒体中心副主任；沈阳建筑大学班长、院学生会主席。"
+  internships:
+    - when: "2026.06 – 2026.10"
+      title: { en: "Algorithm Intern · Agent &amp; LLM Systems", zh: "算法实习生 · Agent 与大模型系统" }
+      where: { en: "Tencent · WeCom 企业微信 · Guangzhou", zh: "腾讯 · 企业微信 · 广州" }
+      body:
+        en: "Worked on the Smart-Sheets data-analysis agent and proactive query recommendation: trajectory SFT, Fast/Expert routing, context governance, offline evals, load testing, and caching; also designed rubric rewards for agentic GRPO training. Shipped to production."
+        zh: "负责智能表格数据分析 Agent 与主动分析推荐算法：表格转换轨迹 SFT、Fast/Expert 路由、上下文治理、离线评测、并发压测与缓存优化；参与 Agentic GRPO 训练并设计 rubric 奖励，相关工作已上线。"
+    - when: "2025.12 – 2026.06"
+      title: { en: "NLP Algorithm Intern", zh: "自然语言处理算法实习生" }
+      where: { en: "Baidu · Wenxin App 文心 App · Beijing", zh: "百度 · 文心 App · 北京" }
+      body:
+        en: "Worked on user memory modeling and personalized generation: profile extraction, hybrid retrieval, small-model distillation, and RL post-training. Query rewriting and hybrid retrieval shipped to full traffic."
+        zh: "负责用户记忆建模与个性化生成：画像抽取、混合检索、小模型蒸馏与 RL 优化，用户问题改写与混合检索能力已全量上线。"
+
+news:
+  eyebrow: { en: News, zh: 近期动态 }
+  title: { en: "Recent milestones.", zh: "近期动态" }
+  kinds:
+    paper: { en: Paper, zh: 论文 }
+    work: { en: Work, zh: 工作 }
+    milestone: { en: Milestone, zh: 里程碑 }
+  items:
+    - when: "2026.10"
+      kind: paper
+      body:
+        en: '<a href="https://aclanthology.org/2026.findings-emnlp.2041/">HTA</a> published in <b>Findings of EMNLP 2026</b> (first author), improving GDELT MRR by 18.14 pp.'
+        zh: '<a href="https://aclanthology.org/2026.findings-emnlp.2041/">HTA</a> 发表于 <b>Findings of EMNLP 2026</b>（一作），在 GDELT 上提升 MRR 18.14 个百分点。'
+    - when: "2026.10"
+      kind: work
+      body:
+        en: "Wrapped up the <b>Tencent WeCom</b> internship after shipping the Smart-Sheets data-analysis agent and proactive query recommendation."
+        zh: "结束 <b>腾讯企业微信</b> 实习，完成智能表格数据分析 Agent 与主动分析 Query 推荐并上线。"
+    - when: "2026.07"
+      kind: paper
+      body:
+        en: '<a href="https://aclanthology.org/2026.findings-acl.1471/">Critic Rule Induction</a> published in <b>Findings of ACL 2026</b> (first author).'
+        zh: '<a href="https://aclanthology.org/2026.findings-acl.1471/">Critic Rule Induction</a> 发表于 <b>Findings of ACL 2026</b>（一作）。'
+    - when: "2026.06"
+      kind: work
+      body:
+        en: "Joined <b>Tencent WeCom</b> as an algorithm intern; concluded the <b>Baidu Wenxin App</b> internship with memory retrieval shipped and SUG GRPO hitting a 65.66% blind-eval win rate."
+        zh: "结束 <b>百度文心 App</b> 实习（记忆改写与混合检索全量上线，追问建议 GRPO 双盲胜率 65.66%），随后加入 <b>腾讯企业微信</b>。"
+    - when: "2025.12"
+      kind: work
+      body:
+        en: "Joined <b>Baidu Wenxin App</b> as an NLP algorithm intern."
+        zh: "加入 <b>百度文心 App</b>，担任自然语言处理算法实习生。"
+    - when: "2025.11"
+      kind: paper
+      body:
+        en: '<a href="https://aclanthology.org/2025.findings-emnlp.1017/">DLTKG</a> published in <b>Findings of EMNLP 2025</b> (co-author).'
+        zh: '<a href="https://aclanthology.org/2025.findings-emnlp.1017/">DLTKG</a> 发表于 <b>Findings of EMNLP 2025</b>（共同作者）。'
+    - when: "2024.09"
+      kind: milestone
+      body:
+        en: "Started M.S. studies at Northeastern University (recommended admission)."
+        zh: "通过推荐免试（保研）进入东北大学攻读计算机硕士。"
+
+honours:
+  eyebrow: { en: Honours, zh: 荣誉奖励 }
+  title: { en: "Awards &amp; scholarships.", zh: "获奖与荣誉" }
+  items:
+    - icon: medal
+      tint: orange
+      title: { en: "Computer Games Contest", zh: "中国大学生计算机博弈大赛" }
+      body: { en: "Three national first prizes in the 2023 China Collegiate Computer Games Championship.", zh: "2023 年获三项全国一等奖。" }
+    - icon: monitor
+      tint: blue
+      title: { en: "Computer Design Contest", zh: "中国大学生计算机设计大赛" }
+      body: { en: "National awards for three consecutive years (2021–2023).", zh: "2021–2023 连续三年获国家级奖项。" }
+    - icon: peaks
+      tint: purple
+      title: { en: "MCM / ICM Modeling", zh: "美国大学生数学建模竞赛" }
+      body: { en: "Honorable Mention (H Prize) in the Mathematical Contest in Modeling.", zh: "MCM / ICM 获 Honorable Mention（H 奖）。" }
+    - icon: star
+      tint: pink
+      title: { en: "Provincial &amp; University Honours", zh: "辽宁省优秀毕业生" }
+      body: { en: "Outstanding Graduate of Liaoning, Outstanding Student of Shenyang, National Encouragement &amp; First-class Scholarships.", zh: "另获沈阳市优秀大学生、国家励志奖学金及校一等奖学金。" }
+
+contact:
+  eyebrow: { en: "Available · Class of 2027", zh: "2027 届求职中" }
+  title: { en: "Get in touch.", zh: "联系我" }
+  lead:
+    en: "Open to full-time LLM / Agent algorithm roles for 2027 graduation, or technical questions on our papers and projects."
+    zh: "目前在看 2027 届大模型算法 / Agent 研发全职机会；如果对相关项目或论文有交流需求，欢迎直接发邮件。"
+  fine: { en: "Shenyang, China · PDF résumé is in Chinese", zh: "现居沈阳 · 附件简历为中文 PDF" }
+
+# ---------- /cv/ (English) ----------
+cv:
+  education:
+    - title: "M.S. in Computer Science and Technology"
+      org: "Northeastern University (China)"
+      when: "2024.09 – 2027.07 (expected)"
+      note: "Admitted by recommendation (保研)."
+    - title: "B.Eng. in Computer Science and Technology"
+      org: "Shenyang Jianzhu University"
+      when: "2020.10 – 2024.06"
+  experience:
+    - title: "Algorithm Intern"
+      org: "Tencent · WeCom (企业微信), Guangzhou"
+      when: "2026.06 – 2026.10"
+      bullets:
+        - "<b>Smart-Sheets data-analysis agent:</b> table-conversion trajectory SFT (task success 20% → 80%) with fake-success detection and LLM-as-a-Judge evals; Fast/Expert routing (first-round handoff 32.4% → 71.6%); multi-turn state reliability (CAS writes, zero lost edits over 90 conflict replays)."
+        - "<b>Proactive analysis query recommendation:</b> cold-start strategy and input ablation (10,819 → 1,306 tokens, −87.9%); load testing to a 400K TPM / 47.8 QPM / P99 20.4s operating point; revision-keyed caching (cache-miss load P50 6.21s, −32.1%)."
+        - "Took part in agentic GRPO training, designing the rubric rewards."
+    - title: "NLP Algorithm Intern"
+      org: "Baidu · Wenxin App (文心 App), Beijing"
+      when: "2025.12 – 2026.06"
+      bullets:
+        - "<b>User memory extraction and retrieval:</b> two-level profile extraction, Self-Query rewriting (81.7% effective), rewriter distilled to Qwen3-4B and shipped; BM25 + Qwen3-Embedding + Qwen3-Reranker hybrid retrieval (Recall@5 67.25%), shipped to full traffic."
+        - "<b>Follow-up suggestion (SUG) GRPO:</b> click-preference reward model (ranking accuracy 54%), GRPO on verl over 130K online samples for Qwen3-1.7B; high-quality rate 78.91% → 96.00%, blind-eval win rate 65.66% (+91% relative)."
+  skills:
+    - { k: "Agent &amp; LLM systems", v: "tool calling and task routing, context governance, RAG / user memory, trajectory SFT / GRPO post-training, reward modeling, reliability evaluation." }
+    - { k: "Engineering", v: "Python, TypeScript / NestJS; fine-tuning and distillation, verl, vLLM, ms-swift, automated evaluation, serving and load testing." }
+    - { k: "Languages", v: "Chinese (native); English (CET-6)." }
+  awards:
+    - "Outstanding Graduate of Liaoning Province; Outstanding University Student of Shenyang City."
+    - "National Encouragement Scholarship; University First-class Scholarship."
+    - "<b>China Collegiate Computer Games Championship</b> — three national first prizes (2023)."
+    - "<b>China Collegiate Computer Design Contest</b> — national awards, three consecutive years (2021–2023)."
+    - "Honorable Mention, <b>MCM/ICM</b>."
+  service:
+    - "Northeastern University — graduate Party branch secretary; deputy director, new-media center of the school graduate student union."
+    - "Shenyang Jianzhu University — class monitor; president of the student union."

@@ -1,16 +1,156 @@
 ---
-layout: default
+layout: base
 ---
+{%- assign lang = page.lang | default: "en" -%}
+{%- assign t = site.data.i18n[lang] -%}
+{%- assign p = site.data.profile -%}
+{%- assign projects = site.portfolio | where: "featured", true | sort: "order" -%}
+{%- assign papers = site.publications | where: "featured", true | sort: "order" -%}
 
-{% include base_path %}
+<section class="hero" id="top">
+  <div class="container">
+    <div class="intro">
+      <div class="intro-text">
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{ p.hero.eyebrow[lang] }}</span>
+        <h1 class="display" translate="no">{{ p.name[lang] }}<span class="alt-name">{{ p.alt_name[lang] }}</span></h1>
+        <p class="tagline">{{ p.hero.tagline[lang] }}</p>
+        <p class="lead">{{ p.hero.lead[lang] }}</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="{{ p.cv_pdf | relative_url }}" target="_blank" rel="noopener">{% include icon.html name="download" %}{{ t.download_cv }}</a>
+          <a class="btn btn-text" href="mailto:{{ p.email }}">{{ t.email }}{% include icon.html name="external" %}</a>
+          <a class="btn btn-text" href="https://github.com/{{ p.github }}" target="_blank" rel="noopener">GitHub{% include icon.html name="external" %}</a>
+        </div>
+      </div>
+      <img class="hero-art" src="{{ '/images/memory-glass.webp' | relative_url }}" width="960" height="960" alt="" fetchpriority="high">
+    </div>
+    <nav class="profile-index" aria-label="{{ p.overview.label[lang] }}">
+      <a href="#projects"><strong>{{ projects.size }}</strong><span>{{ t.project_count }}</span><i aria-hidden="true">↘</i></a>
+      {%- assign first_author_papers = site.publications | where_exp: "paper", "paper.role_label.en == 'First author'" %}
+      <a href="#papers"><strong>{{ first_author_papers.size }}</strong><span>{{ t.paper_count }}</span><i aria-hidden="true">↘</i></a>
+      <a href="#experience"><strong>{{ p.experience.internships.size }}</strong><span>{{ t.internship_count }}</span><i aria-hidden="true">↘</i></a>
+    </nav>
+  </div>
+</section>
 
-{% assign body_class = "lang-en" %}
-{% if page.lang == "zh-CN" or page.lang == "zh" %}
-  {% assign body_class = "lang-zh" %}
-{% endif %}
+<!-- ============ PROJECTS ============ -->
+<section class="section" id="projects">
+  <div class="container" id="studio">
+    <div class="section-head">
+      <h2 class="h2" data-reveal>{{ p.projects.eyebrow[lang] }}</h2>
+      <p class="lead" data-reveal>{{ p.projects.lead[lang] }}</p>
+    </div>
+    <div class="grid-2">
+      {%- for it in projects %}
+      {% include project-card.html item=it %}
+      {%- endfor %}
+    </div>
+    <p class="section-more" data-reveal><a href="{{ '/portfolio/' | relative_url }}">{{ t.all_projects }} ›</a></p>
+  </div>
+</section>
 
-<div id="main" role="main" class="atelier-shell {{ body_class }}">
-  <article class="atelier" itemscope itemtype="http://schema.org/Person">
-    {{ content }}
-  </article>
-</div>
+<!-- ============ PAPERS ============ -->
+<section class="section" id="papers">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="h2" data-reveal>{{ p.papers.title[lang] }}</h2>
+      <p class="lead" data-reveal>{{ p.papers.lead[lang] }}</p>
+    </div>
+    <div class="pubs">
+      {%- for it in papers %}
+      {% include pub-card.html item=it %}
+      {%- endfor %}
+    </div>
+    <p class="section-more" data-reveal><a href="{{ '/publications/' | relative_url }}">{{ t.all_papers }} ›</a></p>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+{%- assign ex = p.experience %}
+<section class="section" id="experience">
+  <div class="container" id="ledger">
+    <div class="section-head">
+      <h2 class="h2" data-reveal>{{ ex.title[lang] }}</h2>
+    </div>
+    <div class="grid-2">
+      {%- assign groups = "education,internships" | split: "," %}
+      {%- for g in groups %}
+      <div class="panel surface" data-reveal>
+        <h3 class="panel-title"><span class="icon {% if g == 'education' %}tint-blue{% else %}tint-green{% endif %}">{% if g == "education" %}{% include icon.html name="school" %}{% else %}{% include icon.html name="briefcase" %}{% endif %}</span>{{ t[g] }}</h3>
+        <ol class="timeline">
+          {%- for e in ex[g] %}
+          <li class="tl">
+            <span class="when">{{ e.when[lang] | default: e.when }}</span>
+            <h4>{{ e.title[lang] }}</h4>
+            {%- if e.where %}<div class="where">{{ e.where[lang] }}</div>{% endif %}
+            <p>{{ e.body[lang] }}</p>
+          </li>
+          {%- endfor %}
+        </ol>
+        {%- if g == "education" and ex.service %}
+        <div class="panel-note">
+          <span class="panel-note-label">{{ ex.service.label[lang] }}</span>
+          <p>{{ ex.service.body[lang] }}</p>
+        </div>
+        {%- endif %}
+      </div>
+      {%- endfor %}
+    </div>
+    <section id="pursuits" class="skills" aria-labelledby="skills-title">
+      <h3 class="panel-title" id="skills-title">{{ p.overview.tech.title[lang] }}</h3>
+      <dl class="tech-groups">
+        {% for group in p.overview.tech.groups %}
+        <div><dt>{{ group.label[lang] }}</dt><dd>{{ group.chips[lang] | join: " · " }}</dd></div>
+        {% endfor %}
+      </dl>
+    </section>
+  </div>
+</section>
+
+<!-- ============ NEWS ============ -->
+<section class="section" id="news">
+  <div class="container" id="dispatches">
+    <div class="section-head">
+      <h2 class="h2" data-reveal>{{ p.news.title[lang] }}</h2>
+    </div>
+    <div class="news surface" data-reveal>
+      {%- for n in p.news.items %}
+      <div class="news-row"><span class="when">{{ n.when }}</span><span class="tag {{ n.kind }}">{{ p.news.kinds[n.kind][lang] }}</span><span class="body">{{ n.body[lang] }}</span></div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ============ HONOURS ============ -->
+<section class="section" id="honours">
+  <div class="container" id="laurels">
+    <div class="section-head">
+      <h2 class="h2" data-reveal>{{ p.honours.title[lang] }}</h2>
+    </div>
+    <div class="grid-4">
+      {%- for h in p.honours.items %}
+      <article class="honour surface lift" data-reveal>
+        <span class="icon tint-{{ h.tint }}">{% include icon.html name=h.icon %}</span>
+        <h3>{{ h.title[lang] }}</h3>
+        <p>{{ h.body[lang] }}</p>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="contact surface" data-reveal>
+      <span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{ p.contact.eyebrow[lang] }}</span>
+      <h2 class="h2">{{ p.contact.title[lang] }}</h2>
+      <p class="lead">{{ p.contact.lead[lang] }}</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="mailto:{{ p.email }}">{% include icon.html name="mail" stroke="2" %}{{ p.email }}</a>
+        <a class="btn btn-secondary" href="{{ p.cv_pdf | relative_url }}" target="_blank" rel="noopener">{{ t.download_cv }}</a>
+        <a class="btn btn-secondary" href="https://github.com/{{ p.github }}" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <p class="fine">{{ p.contact.fine[lang] }}</p>
+    </div>
+  </div>
+</section>

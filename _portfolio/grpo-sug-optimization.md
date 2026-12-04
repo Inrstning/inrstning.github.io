@@ -1,11 +1,20 @@
 ---
-title: "GRPO-based SUG Model Optimization"
-excerpt: "verl + FSDP + vLLM rollout. CTR Reward Model (Qwen3-embedding + MLP). GSPO converges in 150 vs. 300 steps. **High-quality rate 78.91% → 96.00%**, blind-eval **65.66% vs. 34.34% (+91% relative)**."
-collection: portfolio
-date: 2026-03-01
+title: "Wenxin App — GRPO-based Follow-up Suggestion (SUG) Optimization"
+excerpt: "Click-preference reward model plus GRPO on verl over 130K online samples for Qwen3-1.7B: high-quality rate 78.91% → 96.00%, blind-eval win rate 65.66% vs. 34.34% (+91% relative)."
+date: 2026-06-01
+featured: true
+order: 4
+org: baidu
+org_label: { en: "Baidu · Wenxin App", zh: "百度 · 文心 App" }
+when: "2026.02 – 2026.06"
+role: { en: "Algorithm lead · verl + Qwen3-1.7B", zh: "算法负责人 · verl + Qwen3-1.7B" }
+card_title: { en: "GRPO-based follow-up suggestion (SUG)", zh: "追问建议（SUG）GRPO 优化" }
+summary:
+  en: "Trained a click-preference reward model (54% ranking accuracy) with multi-level negatives, then ran GRPO on verl over 130K online samples for Qwen3-1.7B. Multiplicative format, QC, and preference rewards prevented reward hacking and lifted high-quality rate from 78.91% to 96.00%."
+  zh: "通过多级负采样与混合排序损失训练点击偏好奖励模型（排序准确率 54%），随后在 verl 上基于 13 万条线上样本对 Qwen3-1.7B 做 GRPO；将格式、质控与偏好奖励乘积耦合以防 Reward Hacking，高质量建议占比从 78.91% 升至 96.00%。"
+metric: { num: "+91%", short: { en: "relative win rate", zh: "胜率相对提升" }, label: { en: "relative win rate · blind eval 65.66%", zh: "胜率相对提升 · 双盲 65.66%" } }
+chips: { en: [GRPO, Reward Model, verl, vLLM], zh: [GRPO, 奖励模型, verl, vLLM] }
 ---
-
-**Role:** Algorithm lead · **Org:** Baidu / Wenxin App · **Timeline:** 2026.02 – 2026.06
 
 ## Problem
 

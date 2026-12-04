@@ -1,0 +1,63 @@
+---
+layout: page
+title: CV
+eyebrow: Curriculum vitae
+lead: "An English summary of my résumé. The formal PDF (in Chinese) is the authoritative version."
+permalink: /cv/
+narrow: true
+redirect_from:
+  - /resume
+  - /resume/
+---
+{%- assign p = site.data.profile -%}
+{%- assign cv = p.cv -%}
+{%- assign pubs = site.publications | sort: "order" -%}
+{%- assign projects = site.portfolio | sort: "order" -%}
+
+<div class="hero-actions cv-actions">
+  <a class="btn btn-primary" href="{{ p.cv_pdf | relative_url }}" target="_blank" rel="noopener">{% include icon.html name="download" stroke="2" %}Download PDF (Chinese)</a>
+  <a class="btn btn-secondary" href="mailto:{{ p.email }}">{% include icon.html name="mail" stroke="2" %}{{ p.email }}</a>
+  <a class="btn btn-secondary" href="https://github.com/{{ p.github }}" target="_blank" rel="noopener">{% include icon.html name="code" stroke="2" %}GitHub</a>
+</div>
+
+<article class="doc surface prose cv">
+  <h2>Education</h2>
+  {%- for e in cv.education %}
+  <div class="cv-entry">
+    <div class="cv-line"><h3>{{ e.title }}</h3><span class="when">{{ e.when }}</span></div>
+    <div class="where">{{ e.org }}{% if e.note %} · {{ e.note }}{% endif %}</div>
+  </div>
+  {%- endfor %}
+
+  <h2>Experience</h2>
+  {%- for e in cv.experience %}
+  <div class="cv-entry">
+    <div class="cv-line"><h3>{{ e.title }}</h3><span class="when">{{ e.when }}</span></div>
+    <div class="where">{{ e.org }}</div>
+    <ul>{% for b in e.bullets %}<li>{{ b }}</li>{% endfor %}</ul>
+  </div>
+  {%- endfor %}
+
+  <h2>Publications</h2>
+  <ol class="cv-pubs">
+    {%- for it in pubs %}
+    <li>{{ it.authors | replace: "Yingsong Ning", "<b>Yingsong Ning</b>" }}. <a href="{{ it.url | relative_url }}">{{ it.title }}</a>. <i>{{ it.venue }}</i>, {{ it.date | date: "%Y" }}.{% if it.role_label.en == "First author" %} <span class="badge muted">First author</span>{% endif %}</li>
+    {%- endfor %}
+  </ol>
+
+  <h2>Projects</h2>
+  <ul class="cv-projects">
+    {%- for it in projects %}
+    <li><a href="{{ it.url | relative_url }}">{{ it.title }}</a> <span class="when">{{ it.when }}</span><br /><span class="muted">{{ it.excerpt | strip_html | strip_newlines }}</span></li>
+    {%- endfor %}
+  </ul>
+
+  <h2>Skills</h2>
+  <ul>{% for s in cv.skills %}<li><b>{{ s.k }}</b> — {{ s.v }}</li>{% endfor %}</ul>
+
+  <h2>Honours</h2>
+  <ul>{% for a in cv.awards %}<li>{{ a }}</li>{% endfor %}</ul>
+
+  <h2>Service &amp; leadership</h2>
+  <ul>{% for s in cv.service %}<li>{{ s }}</li>{% endfor %}</ul>
+</article>

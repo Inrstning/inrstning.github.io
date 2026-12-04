@@ -1,11 +1,20 @@
 ---
 title: "WeCom Smart Sheets — Data-Analysis Agent"
-excerpt: "Trajectory SFT lifts table-conversion task success **20% → 80%**; Fast/Expert routing raises first-round handoff **32.4% → 71.6%**; CAS writes with conflict-patch replay give zero lost edits across 90 conflict replays."
-collection: portfolio
+excerpt: "Trajectory SFT lifts table-conversion task success from 20% to 80%; Fast/Expert routing raises first-round handoff from 32.4% to 71.6%; CAS writes with conflict-patch replay give zero lost edits across 90 conflict replays."
 date: 2026-10-01
+featured: true
+order: 1
+org: tencent
+org_label: { en: "Tencent · WeCom", zh: "腾讯 · 企业微信" }
+when: "2026.06 – 2026.10"
+role: { en: "Agent algorithm R&D", zh: "Agent 算法研发" }
+card_title: { en: "Smart-Sheets data-analysis agent", zh: "智能表格数据分析 Agent" }
+summary:
+  en: "Selected successful table-conversion trajectories for SFT (task success 20% → 80%), catching fake successes with format checks and SUM/AVG audits; built Fast/Expert routing (first-round handoff 32.4% → 71.6%) and CAS writes with conflict-patch replay (zero lost edits across 90 replays)."
+  zh: "围绕智能表格数据分析：筛选表格转换成功轨迹做 SFT（成功率 20% → 80%），结合格式校验与 SUM/AVG 核对识别伪成功；设计 Fast/Expert 动态路由（首轮交接率 32.4% → 71.6%）和 CAS 原子写回策略（90 次冲突回放修改零丢失）。"
+metric: { num: "20→80%", short: { en: "task success", zh: "任务成功率" }, label: { en: "task success · handoff rate 71.6%", zh: "任务成功率 · 交接率 71.6%" } }
+chips: { en: [Trajectory SFT, Routing, Context, LLM-as-a-Judge], zh: [轨迹 SFT, 动态路由, 上下文治理, LLM-as-a-Judge] }
 ---
-
-**Role:** Agent algorithm R&D · **Org:** Tencent / WeCom (企业微信) · **Timeline:** 2026.06 – 2026.10
 
 ## Trajectory SFT and reliability evaluation
 

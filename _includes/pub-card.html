@@ -1,0 +1,15 @@
+{%- comment -%} One publication card. Params: item (a _publications document). Uses `lang`, `t`. {%- endcomment -%}
+{%- assign it = include.item -%}
+{%- assign hl = include.level | default: 3 -%}
+<article class="pub surface lift" data-reveal>
+  <div class="pub-venue"><span class="badge">{{ it.venue }}</span><span class="badge ok">{{ it.status[lang] | default: it.status }}</span><span class="badge muted">{{ it.role_label[lang] | default: it.role_label }}</span></div>
+  <h{{ hl }} translate="no"><a href="{{ it.url | relative_url }}">{{ it.title }}</a></h{{ hl }}>
+  <p class="authors" translate="no">{{ it.authors | replace: "Yingsong Ning", "<b>Yingsong Ning</b>" }}</p>
+  <p class="abstract">{{ it.abstract[lang] | default: it.abstract }}</p>
+  <div class="pub-side">
+    {%- if it.paperurl %}
+    <a class="btn btn-sm btn-secondary" href="{{ it.paperurl }}" target="_blank" rel="noopener">{{ it.link_label | default: "Paper" }} ↗</a>
+    {%- endif %}
+    <a class="more pub-more" href="{{ it.url | relative_url }}"{% if lang != "en" %} hreflang="en"{% endif %}>{{ t.bibtex_short | default: t.details }} ›</a>
+  </div>
+</article>

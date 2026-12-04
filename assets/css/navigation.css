@@ -1,0 +1,40 @@
+/* Keep section links within reach on narrow screens, including without JS. */
+@media (max-width: 920px) {
+  html { scroll-padding-top: 128px; }
+
+  .nav, .nav.nav--site {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    height: auto;
+    gap: 2px 8px;
+    padding: 4px 8px;
+    border-radius: 26px;
+  }
+  .nav .brand { min-width: 0; padding-inline-start: 4px; }
+  .nav .brand-mark { flex-shrink: 0; }
+  .nav .brand > [translate] { overflow: hidden; text-overflow: ellipsis; }
+  .nav .nav-side { grid-area: 1 / 2; margin: 0; }
+  .nav .nav-links {
+    display: flex;
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: 100%;
+    margin: 0;
+    overflow-x: auto;
+    scrollbar-width: thin;
+  }
+  .nav .nav-links a {
+    flex: 1 0 auto;
+    justify-content: center;
+    min-height: 44px;
+    padding-inline: clamp(4px, 1vw, 12px);
+    white-space: nowrap;
+  }
+  .nav .nav-links a:focus-visible { outline-offset: -3px; }
+  .nav ~ main .hero { padding-top: 128px; }
+}
+
+@media (max-width: 360px) {
+  .nav .nav-links { gap: 0; }
+  .nav .nav-links a { padding-inline: 2px; font-size: 13px; }
+}
